@@ -970,6 +970,7 @@
   "nav.new": "What's new",
   "nav.projectSettings": "Project settings",
   "nav.support": "Ask for support",
+  "nav.tryNextVersion": "Try the new interface",
   "navigationBar.dashboard.go": "Go to DatoCMS dashboard",
   "navigationBar.visitEnvSite": "Visit {env} site",
   "navigationBar.visitSite": "Visit site",
