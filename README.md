@@ -10,19 +10,24 @@
 
 # DatoCMS translations
 
-We are welcoming community contributions for the translations of the CMS.
+The translations of the DatoCMS interface. Each JSON file is one language: `en.json` is the source, and `<locale>-translation-rules.md` gives the terms and the style of each language.
 
-If you are interested in contributing a translation, please get in touch with us at https://www.datocms.com/support/ so that we can coordinate the work together.
+This repository is a copy. We update it each time we release the CMS, so the files here always match the interface in production.
 
-We'll publicly track the updates using Github issues here, but the bulk of the job is going to be done in [Loco](https://localise.biz/) for which you'll need an invite from us.
+## Contributing
 
-If you find small typos you are free to contribute PRs but for bigger tasks please check the issues or get in touch with us before!
+We welcome corrections and improvements.
 
-## Credit for translations!
+- **For a small fix** (a typo, a wrong term, a translation that reads badly), open a pull request on the JSON file of the language. Follow the rules file of that language, and keep the placeholders (`{name}`, `{count, plural, …}`) and the HTML tags as they are.
+- **For bigger work** (a new language, or a full review of one), open an issue or contact us through the [support form](https://www.datocms.com/support/) first, so we can plan it together.
 
-We are offering generous credits for translating the interface. If you are interested in submitting a new translation, completing an existing one, or proof-reading what we already have please check the issues or get in touch via the support form: https://www.datocms.com/support/
+We do not merge pull requests in this repository. We apply each one in our main repository, add you as a co-author of the commit, and close the pull request when the change is in a release.
 
-Thank you very much!!!
+## Credit for translations
+
+We offer generous credits for translation work. If you want to add a new language, complete an existing one, or proofread one, open an issue or contact us through the [support form](https://www.datocms.com/support/).
+
+Thank you.
 
 <!--datocms-autoinclude-footer start-->
 
