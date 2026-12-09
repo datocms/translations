@@ -1934,7 +1934,7 @@
   "validator.number_range.title": "Rozsah",
   "validator.required.hint": "Pokud je toto pole prázdné, nebude možné položku uložit ani publikovat.",
   "validator.required.title": "Povinné",
-  "validator.required_alt_title.hint": "Urči, která metadata obrázku musí být vyplněna. Funguje pouze s nahráváním typu obrázek. Pokud pole není lokalizované, kontrolujeme pouze hlavní jazyk projektu. Pro kontrolu ostatních jazyků použij <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
+  "validator.required_alt_title.hint": "Urči, která metadata obrázku musí být vyplněna. Funguje pouze s nahráváním typu obrázek. Pokud pole není lokalizované, kontrolujeme pouze hlavní jazyk projektu. Pro kontrolu ostatních jazyků použij <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
   "validator.required_alt_title.title": "Vyžadovat alt nebo název",
   "validator.required_seo_fields.hint": "Urči, které meta informace musí být vyplněny",
   "validator.required_seo_fields.title": "Povinné",

@@ -1934,7 +1934,7 @@
   "validator.number_range.title": "Bereich",
   "validator.required.hint": "Du kannst einen Datensatz nicht speichern oder veröffentlichen, wenn dieses Feld leer ist.",
   "validator.required.title": "Erforderlich",
-  "validator.required_alt_title.hint": "Lege fest, welche Bildmetadaten vorhanden sein müssen. Das funktioniert nur bei Uploads vom Typ Bild. Wenn das Feld nicht lokalisiert ist, prüfen wir nur die Hauptsprache des Projekts. Um die anderen Sprachen zu prüfen, verwende das <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">Asset-Localization-Checker-Plugin</a>.",
+  "validator.required_alt_title.hint": "Lege fest, welche Bildmetadaten vorhanden sein müssen. Das funktioniert nur bei Uploads vom Typ Bild. Wenn das Feld nicht lokalisiert ist, prüfen wir nur die Hauptsprache des Projekts. Um die anderen Sprachen zu prüfen, verwende das <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">Asset-Localization-Checker-Plugin</a>.",
   "validator.required_alt_title.title": "Alt und/oder Titel verlangen",
   "validator.required_seo_fields.hint": "Lege fest, welche Metainformationen vorhanden sein müssen",
   "validator.required_seo_fields.title": "Erforderlich",

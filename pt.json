@@ -1934,7 +1934,7 @@
   "validator.number_range.title": "Intervalo",
   "validator.required.hint": "Não será possível guardar nem publicar um registo se este campo estiver vazio.",
   "validator.required.title": "Obrigatório",
-  "validator.required_alt_title.hint": "Especificar quais os metadados da imagem que têm de estar presentes. Funciona apenas com uploads do tipo imagem. Se o campo não for localizado, verificamos apenas o idioma principal do projeto. Para verificar os outros idiomas, utilizar o <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
+  "validator.required_alt_title.hint": "Especificar quais os metadados da imagem que têm de estar presentes. Funciona apenas com uploads do tipo imagem. Se o campo não for localizado, verificamos apenas o idioma principal do projeto. Para verificar os outros idiomas, utilizar o <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
   "validator.required_alt_title.title": "Exigir alt e/ou title",
   "validator.required_seo_fields.hint": "Especificar quais as meta informações que têm de estar presentes",
   "validator.required_seo_fields.title": "Obrigatório",

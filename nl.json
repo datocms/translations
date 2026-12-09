@@ -1934,7 +1934,7 @@
   "validator.number_range.title": "Bereik",
   "validator.required.hint": "Je kunt een record niet opslaan of publiceren als dit veld leeg is.",
   "validator.required.title": "Verplicht",
-  "validator.required_alt_title.hint": "Geef op welke metadata van de afbeelding aanwezig moet zijn. Dit werkt alleen bij uploads van het type afbeelding. Als het veld niet is gelokaliseerd, checken we alleen de hoofdtaal van het project. Gebruik de <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">Asset Localization Checker-plugin</a> om de andere talen te checken.",
+  "validator.required_alt_title.hint": "Geef op welke metadata van de afbeelding aanwezig moet zijn. Dit werkt alleen bij uploads van het type afbeelding. Als het veld niet is gelokaliseerd, checken we alleen de hoofdtaal van het project. Gebruik de <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">Asset Localization Checker-plugin</a> om de andere talen te checken.",
   "validator.required_alt_title.title": "Alt en/of titel verplicht stellen",
   "validator.required_seo_fields.hint": "Geef op welke metainformatie aanwezig moet zijn.",
   "validator.required_seo_fields.title": "Verplicht",

@@ -568,7 +568,7 @@
   "validator.number_range.title": "Range",
   "validator.required.hint": "You will not be able to save or publish a record if this field is empty.",
   "validator.required.title": "Required",
-  "validator.required_alt_title.hint": "Specify which image metadata has to be present - works only with image type uploads. If the field is not localized, we check only the project's main locale. To check the other locales, use the <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">Asset Localization Checker plugin</a>.",
+  "validator.required_alt_title.hint": "Specify which image metadata has to be present - works only with image type uploads. If the field is not localized, we check only the project's main locale. To check the other locales, use the <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">Asset Localization Checker plugin</a>.",
   "validator.required_alt_title.title": "Require alt and/or title",
   "validator.required_seo_fields.hint": "Specify which meta information has to be present",
   "validator.required_seo_fields.title": "Required",

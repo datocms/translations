@@ -1934,7 +1934,7 @@
   "validator.number_range.title": "Plage",
   "validator.required.hint": "Tu ne pourras pas enregistrer ni publier un élément si ce champ est vide.",
   "validator.required.title": "Obligatoire",
-  "validator.required_alt_title.hint": "Indique quelles métadonnées de l'image doivent être présentes. Fonctionne uniquement avec les médias de type image. Si le champ n'est pas localisé, nous vérifions seulement la langue principale du projet. Pour vérifier les autres langues, utilise le <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
+  "validator.required_alt_title.hint": "Indique quelles métadonnées de l'image doivent être présentes. Fonctionne uniquement avec les médias de type image. Si le champ n'est pas localisé, nous vérifions seulement la langue principale du projet. Pour vérifier les autres langues, utilise le <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
   "validator.required_alt_title.title": "Exiger alt et/ou title",
   "validator.required_seo_fields.hint": "Indique quelles méta-informations doivent être présentes",
   "validator.required_seo_fields.title": "Obligatoire",

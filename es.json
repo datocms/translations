@@ -1934,7 +1934,7 @@
   "validator.number_range.title": "Rango",
   "validator.required.hint": "No podrás guardar ni publicar un registro si este campo está vacío.",
   "validator.required.title": "Obligatorio",
-  "validator.required_alt_title.hint": "Especifica qué metadatos de la imagen deben estar presentes. Funciona solo con las cargas de tipo imagen. Si el campo no está localizado, comprobamos solo el idioma principal del proyecto. Para comprobar los demás idiomas, usa el <a href=\"https://www.datocms.com/marketplace/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
+  "validator.required_alt_title.hint": "Especifica qué metadatos de la imagen deben estar presentes. Funciona solo con las cargas de tipo imagen. Si el campo no está localizado, comprobamos solo el idioma principal del proyecto. Para comprobar los demás idiomas, usa el <a href=\"https://www.datocms.com/plugins/i/datocms-plugin-asset-localization-checker\" target=\"_blank\">plugin Asset Localization Checker</a>.",
   "validator.required_alt_title.title": "Requerir alt y/o title",
   "validator.required_seo_fields.hint": "Especifica qué metainformación debe estar presente",
   "validator.required_seo_fields.title": "Obligatorio",
