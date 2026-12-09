@@ -2,12 +2,25 @@
 
 Questa guida definisce le regole per garantire coerenza nelle traduzioni italiane dell'interfaccia DatoCMS.
 
+## Regole del Copy di Prodotto
+
+Il testo inglese segue le regole del copy di prodotto nel root `AGENTS.md` del repository ("Words of the UI"). La traduzione mantiene lo stesso tono calmo:
+
+- **Mai punti esclamativi**, nemmeno negli errori, nei successi e nei messaggi di benvenuto. Mai "Scusa", "Ops" o emoticon.
+- **Mai "con successo"** (né "correttamente" o simili): il participio passato dice già che ha funzionato.
+- **Successo**: cosa + participio passato + punto ("Record salvato.").
+- **Errore**: "Non è stato possibile + infinito." + il passo successivo ("Non è stato possibile salvare il record. Riprova.").
+- **Conferma**: titolo con "?", corpo che dice la conseguenza, pulsante "Sì, + verbo" ("Sì, elimina").
+- **"per favore"** solo per un vero favore. Un'istruzione inizia con il verbo ("Seleziona un modello.").
+- **I messaggi sono frasi complete e finiscono con un punto**. Titoli, pulsanti ed etichette non hanno il punto.
+- **Il carattere "…"**, mai tre punti "...".
+
 ## Regole Fondamentali
 
 - **Informal "tu"** throughout (mai "Lei" o "Voi")
 - **Technical terms stay in English** (build, build trigger, deploy, webhook, adapter, schema, hook, payload, environment)
 - **Past participles agree with noun gender** ("creata" for singular feminine, "create" for plural)
-- **"per favore"** sempre due parole (mai "perfavore")
+- **"per favore"** sempre due parole (mai "perfavore"), e solo per un vero favore
 - **Elisione obbligatoria** prima di vocale: "l'asset", "l'environment"
 - **"scraping"** è maschile → "completato", non "completata"
 
@@ -18,14 +31,14 @@ Quando il testo si rivolge all'**utente** (di cui non conosciamo il genere), evi
 | ✅ Corretto (senza genere)         | ❌ Sbagliato (con genere)        |
 | --------------------------------- | ------------------------------- |
 | Vuoi davvero eliminare…?          | Sei sicuro di voler eliminare…? |
-| Iniziamo! / Tutto pronto!         | Benvenuto!                      |
+| Iniziamo. / Tutto pronto.         | Benvenuto                       |
 | Conferma di voler procedere       | Sei certo di voler procedere    |
 | Devi effettuare l'accesso         | Devi essere loggato             |
 
 **Strategie**:
 
 - Preferire forme verbali: "Vuoi…?", "Confermi…?", "Devi…" invece di "Sei sicuro/pronto/connesso".
-- Per i messaggi di benvenuto evitare "Benvenuto/Benvenuta": preferire forme neutre e naturali come "Iniziamo!", "Tutto pronto!", "Buon lavoro!", "Ci siamo!". "Ti diamo il benvenuto" è corretto ma più formale.
+- Per i messaggi di benvenuto evitare "Benvenuto/Benvenuta": preferire forme neutre e naturali senza punto esclamativo, come "Iniziamo.", "Tutto pronto.", "Buon lavoro.", "Ci siamo.". "Ti diamo il benvenuto." è corretto ma più formale.
 - Riformulare attorno all'azione, non allo stato dell'utente.
 
 **Importante**: questa regola vale per **qualsiasi persona di cui non conosciamo il genere**, non solo per chi legge ma anche per una terza persona (chi ha modificato un record, chi è stato invitato al progetto). I participi e gli aggettivi riferiti a **oggetti** (record, asset, environment) mantengono invece il normale accordo di genere grammaticale (vedi "Past participles agree with noun gender").
@@ -90,6 +103,15 @@ Il termine **"draft"** resta **sempre** in inglese. **Mai tradurre** come "bozza
 
 **Genere**: maschile → "il draft", "i draft", "creato come draft"
 
+### Collection (IMPORTANTE)
+
+In inglese "collection" indica due cose diverse. In italiano usa due parole diverse, e mai "collezione".
+
+| Inglese                                         | ✅ Corretto                                        |
+| ----------------------------------------------- | ------------------------------------------------- |
+| collection di record (l'elenco dei record di un modello) | elenco ("Torna all'elenco", "Elenco {name}") |
+| collection di asset (una cartella della Media Area)      | raccolta ("Sposta in raccolta", "Raccolta asset") |
+
 ### Publish (IMPORTANTE)
 
 A differenza di `unpublish`, **`publish` si traduce** con il verbo nativo italiano (l'asimmetria è voluta ed è corretta).
@@ -121,8 +143,8 @@ Una "schedule" (la singola regola differita) copre **sia publish che unpublish**
 | Inglese                                | ✅ Corretto                                        |
 | -------------------------------------- | ------------------------------------------------- |
 | Cancel scheduled publication?          | Annullare la pubblicazione programmata?           |
-| Scheduled publication … cancelled!     | Pubblicazione programmata annullata con successo! |
-| Couldn't cancel scheduled publication! | Non è stato possibile annullare la pubblicazione programmata! |
+| Scheduled publication … canceled.      | Pubblicazione programmata annullata.              |
+| Could not cancel scheduled publication. | Non è stato possibile annullare la pubblicazione programmata. Riprova. |
 | Yes, stop automatic publication        | Sì, interrompi la pubblicazione automatica        |
 
 ### Stati del Record
@@ -148,6 +170,8 @@ Per i titoli delle dialog che chiedono conferma, usare l'**infinitivo** con punt
 | Dialog di conferma | "Ripristinare questa versione?"            |
 | Dialog di conferma | "Effettuare l'unpublish dei record figli?" |
 
+Il **corpo** della dialog dice la conseguenza, con una frase completa che finisce con il punto ("Il record verrà eliminato definitivamente. Questa azione non può essere annullata."). Il **pulsante** di conferma è "Sì, + verbo all'imperativo" ("Sì, elimina").
+
 Per i **pulsanti di azione**, usare l'**imperativo**:
 
 | Tipo     | Esempio                |
@@ -170,25 +194,26 @@ Per i **pulsanti di azione**, usare l'**imperativo**:
 
 ### Punteggiatura nei Messaggi
 
-| Tipo di messaggio       | Punteggiatura         | Esempio                                    |
-| ----------------------- | --------------------- | ------------------------------------------ |
-| **Errore/Fallimento**   | Punto esclamativo `!` | "Non è stato possibile salvare il record!" |
-| **Successo con azione** | Punto esclamativo `!` | "Record salvato con successo!"             |
-| **Successo neutro**     | Nessuna o punto       | "Record salvato con successo"              |
-| **Descrizione/Info**    | Punto `.`             | "Questo campo è obbligatorio."             |
-| **Label UI**            | Nessuna               | "Salva record"                             |
+| Tipo di messaggio       | Punteggiatura         | Esempio                                                  |
+| ----------------------- | --------------------- | -------------------------------------------------------- |
+| **Errore/Fallimento**   | Punto `.`             | "Non è stato possibile salvare il record. Riprova."      |
+| **Successo**            | Punto `.`             | "Record salvato."                                        |
+| **Descrizione/Info**    | Punto `.`             | "Questo campo è obbligatorio."                           |
+| **Titolo, pulsante, label UI** | Nessuna        | "Salva record"                                           |
 
-**Regola generale**: I messaggi di errore hanno **sempre** `!` per urgenza. I messaggi di successo possono avere `!` per enfasi o essere neutri.
+**Regola generale**: **mai** il punto esclamativo `!`. I messaggi sono frasi complete che finiscono con il punto; titoli, pulsanti ed etichette non hanno il punto. Mai "con successo": il participio passato basta.
 
 ### Pattern per Messaggi di Errore
 
-Usare **sempre** il pattern "Non è stato possibile + infinito":
+Usare **sempre** il pattern "Non è stato possibile + infinito." seguito dal passo successivo:
 
-| ✅ Corretto                      | ❌ Sbagliato            |
-| ------------------------------- | ---------------------- |
-| Non è stato possibile salvare   | Impossibile salvare    |
-| Non è stato possibile eliminare | Non posso eliminare    |
-| Non è stato possibile caricare  | Errore nel caricamento |
+| ✅ Corretto                                         | ❌ Sbagliato            |
+| -------------------------------------------------- | ---------------------- |
+| Non è stato possibile salvare il record. Riprova.  | Impossibile salvare    |
+| Non è stato possibile eliminare il record. Riprova. | Non posso eliminare   |
+| Non è stato possibile caricare il file. Riprova.   | Errore nel caricamento |
+
+"Riprova." è il passo successivo solo per un fallimento che può passare (rete, conflitto). Quando la persona deve cambiare qualcosa, dire cosa. L'errore non dà la colpa all'utente.
 
 ### Expand/Collapse (IMPORTANTE)
 

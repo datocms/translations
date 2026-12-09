@@ -2,12 +2,25 @@
 
 Esta guía define las reglas para garantizar consistencia en las traducciones al español de la interfaz de DatoCMS.
 
+## Tono del producto
+
+El inglés de origen sigue las reglas de texto del producto del `AGENTS.md` raíz del repositorio ("Words of the UI"). La traducción mantiene el mismo tono sereno y completo:
+
+- **Sin signos de exclamación, nunca** (ni `!` ni `¡…!`). Sin "Lo sentimos", "Ups" ni emoticonos.
+- **Sin "con éxito"** ni equivalentes: el pasado ya dice que funcionó ("Registro guardado.").
+- **Éxito**: cosa + participio, con punto ("Registro guardado.").
+- **Error**: "No se pudo" + infinitivo, y después el siguiente paso ("No se pudo guardar el registro. Inténtalo de nuevo.").
+- **Confirmación**: título con ¿…?, cuerpo con la consecuencia, botón "Sí, " + verbo.
+- **"Por favor"** solo cuando pedimos un favor real. Una instrucción empieza con el verbo ("Selecciona un modelo.").
+- **Los mensajes son frases completas que terminan en punto**; los títulos, botones, etiquetas y elementos de menú no llevan punto.
+- Usa el carácter "…", nunca tres puntos ("...").
+
 ## Reglas Fundamentales
 
 - **"Tú" informal** en toda la interfaz (nunca "usted" o "vosotros")
 - **Términos técnicos en inglés** (build, deploy, webhook, adapter, schema, hook, payload, sandbox)
 - **Concordancia verbal y de género** adecuada
-- **"por favor"** siempre dos palabras (nunca "porfavor")
+- **"por favor"** siempre dos palabras (nunca "porfavor"), y solo para un favor real
 
 ## Lenguaje sin género
 
@@ -18,13 +31,13 @@ El español es un idioma con género gramatical. Cuando un texto **se dirige al 
 Estrategias:
 
 - Prefiere formas verbales ("¿Quieres…?", "¿Confirmas…?", "Debes…") en lugar de adjetivos de estado ("¿Estás seguro?", "¿Estás listo?", "Estás conectado").
-- En mensajes de bienvenida, evita "Bienvenido" (con género); usa formas neutras como "¡Te damos la bienvenida!" o "¡Empecemos!".
+- En mensajes de bienvenida, evita "Bienvenido" (con género); usa formas neutras sin exclamación como "Te damos la bienvenida." o "Empecemos."
 
 | ✅ Correcto (neutro)                          | ❌ Incorrecto (con género)                                  |
 | -------------------------------------------- | --------------------------------------------------------- |
 | ¿Quieres eliminar este registro?             | ¿Estás seguro de que quieres eliminar este registro?      |
 | ¿Confirmas que quieres salir de la página?   | ¿Estás seguro de que quieres salir de la página?          |
-| ¡Te damos la bienvenida! / ¡Empecemos!       | ¡Bienvenido! / ¡Bienvenido a bordo!                       |
+| Te damos la bienvenida. / Empecemos.         | Bienvenido. / Bienvenido a bordo.                         |
 | Debes iniciar sesión                         | Tienes que estar conectado / logueado                     |
 
 ## Sustantivos Interpolados (IMPORTANTE)
@@ -56,6 +69,15 @@ El problema es concreto: si un modelo se llama "Página", `Nuevo {itemType}` mue
 **También con nuestras propias cadenas**: `{inputTypeName}` viene de `filter.fieldType.*`, así que lo controlamos nosotros, pero el género cambia según el tipo ("una fecha", "un booleano", "un estado"). Ningún artículo sirve para todos.
 
 ## Reglas de Disambiguación
+
+### Collection (IMPORTANTE)
+
+En inglés "collection" indica dos cosas distintas. En español usa dos palabras distintas.
+
+| Inglés                                                     | ✅ Correcto                                     |
+| ---------------------------------------------------------- | ---------------------------------------------- |
+| lista de registros (la página con los registros de un modelo, "list") | lista ("Volver a la lista", "Posición en la lista") |
+| collection de assets (una carpeta de la Media Area)        | colección ("Mover a colección", "Colección de assets") |
 
 ### Unpublish/Unpublishing (IMPORTANTE)
 
@@ -105,6 +127,8 @@ Para títulos de diálogos que piden confirmación, usar el **infinitivo** con s
 | Diálogo de confirmación | "¿Cancelar la publicación?"      |
 | Diálogo de confirmación | "¿Despublicar registros hijos?"  |
 
+El **cuerpo** del diálogo dice la consecuencia en una frase completa con punto ("El registro se eliminará de forma permanente. No se puede deshacer."). El **botón** de confirmación es "Sí, " + verbo en infinitivo ("Sí, eliminar este registro").
+
 **IMPORTANTE**: En español, los signos de interrogación van al **inicio** (¿) y al **final** (?).
 
 | ✅ Correcto                    | ❌ Incorrecto              |
@@ -125,28 +149,27 @@ Para **botones de acción**, usar el **infinitivo**:
 
 Usar **siempre** el patrón "No se pudo + infinitivo" (forma impersonal):
 
-| ✅ Correcto                    | ❌ Incorrecto              |
-| ----------------------------- | ------------------------- |
-| No se pudo guardar            | No pudimos guardar        |
-| No se pudo eliminar           | Imposible eliminar        |
-| No se pudo cargar             | Error en la carga         |
-| No se pudieron publicar       | No pudimos publicar       |
+Después de la frase de error viene el siguiente paso. "Inténtalo de nuevo." solo cuando el fallo puede pasar (red, conflicto); si la persona debe cambiar algo, di qué.
 
-**Nunca usar** la primera persona del plural ("No pudimos...").
+| ✅ Correcto                                                  | ❌ Incorrecto              |
+| ----------------------------------------------------------- | ------------------------- |
+| No se pudo guardar el registro. Inténtalo de nuevo.         | No pudimos guardar        |
+| No se pudo eliminar el registro. Inténtalo de nuevo.        | Imposible eliminar        |
+| No se pudo cargar la lista. Recarga la página.              | Error en la carga         |
+| No se pudieron publicar los registros. Inténtalo de nuevo.  | No pudimos publicar       |
+
+**Nunca usar** la primera persona del plural ("No pudimos…"). El error no culpa a la persona.
 
 ### Puntuación en Mensajes
 
 | Tipo de mensaje      | Puntuación                | Ejemplo                              |
 | -------------------- | ------------------------- | ------------------------------------ |
-| **Error/Fallo**      | Signo de exclamación `!`  | "¡No se pudo guardar el registro!"   |
-| **Éxito con acción** | Signo de exclamación `!`  | "¡Registro guardado con éxito!"      |
-| **Éxito neutro**     | Sin puntuación o punto    | "Registro guardado con éxito"        |
+| **Error/Fallo**      | Punto `.`                 | "No se pudo guardar el registro. Inténtalo de nuevo." |
+| **Éxito**            | Punto `.`                 | "Registro guardado."                 |
 | **Descripción/Info** | Punto `.`                 | "Este campo es obligatorio."         |
-| **Label de UI**      | Sin puntuación            | "Guardar registro"                   |
+| **Título, botón, label de UI** | Sin puntuación  | "Guardar registro"                   |
 
-**Regla general**: Los mensajes de error llevan **siempre** `!` para indicar urgencia.
-
-**IMPORTANTE**: En español, el signo de exclamación va al **inicio** (¡) y al **final** (!).
+**Regla general**: Los mensajes son frases completas y terminan en punto. **Nunca** se usan signos de exclamación (ni `¡` ni `!`), ni siquiera para errores o para dar énfasis. Nunca se escribe "con éxito" ni equivalentes. Para una carga o una acción que pide más datos, usa el carácter "…" (nunca "...").
 
 ### Expand/Collapse
 
@@ -212,8 +235,8 @@ Una **"programación"** (la regla diferida única) cubre **tanto la publicación
 | Inglés                                         | ✅ Español                                     |
 | ---------------------------------------------- | --------------------------------------------- |
 | Cancel scheduled publication?                  | ¿Cancelar la publicación programada?          |
-| Scheduled publication successfully cancelled!  | ¡La publicación programada se canceló con éxito! |
-| Couldn't cancel scheduled publication!         | ¡No se pudo cancelar la publicación programada! |
+| Scheduled publication canceled.                | Publicación programada cancelada.             |
+| Could not cancel the scheduled publication. Try again. | No se pudo cancelar la publicación programada. Inténtalo de nuevo. |
 
 Excepciones de espejo (donde **no** se usa "cancelar"):
 
@@ -221,7 +244,7 @@ Excepciones de espejo (donde **no** se usa "cancelar"):
 - "Stop" cuando el inglés realmente dice stop: "Yes, stop automatic publication" → **"Sí, detener la publicación automática"**.
 - "automatic/automatically" → **"automática/automáticamente"**.
 
-**Consistencia**: usar **"... programada el"** para las columnas y metadatos de fecha (evitar el uso aislado de "... programada para").
+**Consistencia**: usar **"… programada el"** para las columnas y metadatos de fecha (evitar el uso aislado de "… programada para").
 
 ### Estados del registro (Record states)
 

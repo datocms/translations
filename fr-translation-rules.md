@@ -2,15 +2,28 @@
 
 Ce guide définit les règles pour garantir la cohérence des traductions françaises de l'interface DatoCMS.
 
+## Ton du produit
+
+L'anglais source suit les règles des textes du produit du `AGENTS.md` racine du dépôt (« Words of the UI »). La traduction garde le même ton calme et complet :
+
+- **Aucun point d'exclamation, jamais.** Pas de « Désolé », pas de « Oups », pas d'émoticônes.
+- **Pas de « avec succès »** ni d'équivalent : le passé dit déjà que cela a marché (« Élément créé. »).
+- **Succès** : chose + participe passé, avec un point (« Élément créé. »).
+- **Erreur** : « Impossible de » + infinitif, puis la prochaine étape (« Impossible d'enregistrer l'élément. Réessaie. »).
+- **Confirmation** : titre avec « ? », corps avec la conséquence, bouton « Oui, » + verbe.
+- **« S'il te plaît »** seulement pour un vrai service. Une consigne commence par le verbe (« Sélectionne un modèle. »).
+- **Les messages sont des phrases complètes qui finissent par un point** ; les titres, boutons, libellés et éléments de menu n'ont pas de point.
+- Utilise le caractère « … », jamais trois points (« ... »).
+
 ## Règles Fondamentales
 
 - **Tutoiement** dans toute l'interface (jamais « vous »)
 - **Termes techniques en anglais** : build, build trigger, deploy, webhook, adapter, schema, hook, payload, token, plugin, API, SEO, URL
 - **Accord du participe passé** avec le nom qu'il qualifie : « Élément créé », « Filtre mis à jour »
-- **Espace insécable avant** `!`, `?`, `:`, `;` (typographie française)
+- **Espace insécable avant** `?`, `:`, `;` (typographie française)
 - **« Asset »** se traduit par **« média »** (masculin) → « le média », « les médias », « ce média »
 - **« Save »** se traduit **toujours** par **« Enregistrer »** (jamais « Sauvegarder »)
-- **Masculin par défaut** : quand le contexte ne permet pas de déterminer le genre du nom qualifié, utiliser le masculin (ex. « Créé avec succès » et non « Créé(e) avec succès »)
+- **Masculin par défaut** : quand le contexte ne permet pas de déterminer le genre du nom qualifié, utiliser le masculin (ex. « Créé » et non « Créé(e) »)
 - **Capitalisation française** : seul le premier mot d'un titre prend la majuscule (ex. « Paramètres du projet », jamais « Paramètres Du Projet »)
 
 ## Langage Non Genré (IMPORTANT)
@@ -23,12 +36,12 @@ Le français est une langue genrée, mais le genre de la personne qui utilise l'
 | Confirmes-tu cette opération ?  | Es-tu certain de cette opération ?  |
 | Tu dois te connecter            | Tu dois être connecté(e)            |
 | Tu n'es pas encore inscrit ?    | _(si reformulable)_ S'inscrire      |
-| Tout est prêt !                 | Te voilà prêt(e) !                  |
+| Tout est prêt.                  | Te voilà prêt(e).                   |
 
 Stratégies :
 
 - Préférer les **formes verbales** (« Tu veux… ? », « Confirmes-tu… ? », « Tu dois… ») aux **adjectifs d'état** (« Es-tu sûr/certain/prêt/connecté… ? »).
-- Pour les messages d'accueil, préférer une forme neutre invariable (« Bienvenue ! », « Tout est prêt ! ») plutôt qu'un adjectif accordé.
+- Pour les messages d'accueil, préférer une forme neutre invariable (« Bienvenue. », « Tout est prêt. ») plutôt qu'un adjectif accordé.
 - En dernier recours seulement, le doublet entre parenthèses (« connecté(e) ») reste acceptable, mais une reformulation verbale est toujours préférable.
 
 **IMPORTANT** : cette règle s'applique à **toute personne dont le genre nous est inconnu**, pas seulement à celle qui lit mais aussi à une tierce personne (qui a modifié un élément, qui a été invitée au projet). Les participes passés et adjectifs qui qualifient un **objet** (élément, média, environnement) gardent en revanche l'accord grammatical normal (voir « Accord du Participe Passé »).
@@ -63,6 +76,15 @@ Le problème est concret : si un modèle s'appelle « Page », `Nouveau {itemTyp
 
 ## Règles de Désambiguïsation
 
+### Collection (IMPORTANT)
+
+En anglais, "collection" désigne deux choses différentes. En français, utilise deux mots différents.
+
+| Anglais                                                     | ✅ Correct                                       |
+| ----------------------------------------------------------- | ----------------------------------------------- |
+| liste des éléments (la page avec les éléments d'un modèle, "list") | liste (« Retourner à la liste », « Position dans la liste ») |
+| collection d'assets (un dossier de l'espace médias)         | collection (« Déplacer vers une collection », « Collection de médias ») |
+
 ### Dépublier / Dépublication
 
 Contrairement à l'anglais « unpublish », le français utilise **« dépublier »** (verbe) et **« dépublication »** (nom) :
@@ -71,8 +93,8 @@ Contrairement à l'anglais « unpublish », le français utilise **« dépublier
 | ------------------------ | ----------------------- |
 | Unpublish                | Dépublier               |
 | Unpublishing             | Dépublication           |
-| Couldn't unpublish       | Impossible de dépublier |
-| Successfully unpublished | Dépublié avec succès    |
+| Could not unpublish      | Impossible de dépublier |
+| Unpublished              | Dépublié                |
 
 ### Planification (Schedule / Scheduling) (IMPORTANT)
 
@@ -94,8 +116,8 @@ Une **« schedule »** (la règle différée unique) couvre **à la fois la publ
 | Anglais                                  | ✅ Français                                         |
 | ---------------------------------------- | -------------------------------------------------- |
 | Cancel scheduled publication?            | Annuler la publication programmée ?                |
-| Scheduled publication successfully cancelled! | Publication programmée annulée avec succès !  |
-| Couldn't cancel scheduled publication!   | Impossible d'annuler la publication programmée !   |
+| Scheduled publication canceled.          | Publication programmée annulée.                    |
+| Could not cancel the scheduled publication. Try again. | Impossible d'annuler la publication programmée. Réessaie. |
 
 Exceptions au verbe « annuler » :
 
@@ -122,16 +144,16 @@ Le participe passé doit **toujours** s'accorder en genre et en nombre avec le s
 
 | ✅ Correct                        | ❌ Incorrect                   |
 | -------------------------------- | ----------------------------- |
-| Élément **créé** avec succès     | Élément créée avec succès     |
+| Élément **créé**                 | Élément créée                 |
 | Élément **mis** à jour           | Élément mise à jour           |
-| Élément **dépublié** avec succès | Élément dépublier avec succès |
-| Élément **publié** avec succès   | Élément publiée avec succès   |
+| Élément **dépublié**             | Élément dépublier             |
+| Élément **publié**               | Élément publiée               |
 | Le média a été **supprimé**      | Le média a été supprimée      |
 | Les éléments ont été **créés**   | Les éléments ont été créées   |
 
 **Rappel** : « Élément » est masculin, « média » est masculin, « filtre » est masculin.
 
-Quand le contexte ne permet pas de déterminer le genre (ex. message générique réutilisé pour plusieurs types d'objets), utiliser le **masculin par défaut** : « Créé avec succès », « Mis à jour avec succès ».
+Quand le contexte ne permet pas de déterminer le genre (ex. message générique réutilisé pour plusieurs types d'objets), utiliser le **masculin par défaut** : « Créé. », « Mis à jour. ».
 
 ### Titres des Dialogues de Confirmation
 
@@ -142,6 +164,8 @@ Pour les titres des dialogues qui demandent confirmation, utiliser l'**infinitif
 | Dialogue confirmer | Supprimer cet élément ?   |
 | Dialogue confirmer | Dépublier ce contenu ?    |
 | Dialogue confirmer | Restaurer cette version ? |
+
+Le **corps** du dialogue dit la conséquence en une phrase complète avec un point (« L'élément sera supprimé définitivement. Cette action est irréversible. »). Le **bouton** de confirmation est « Oui, » + infinitif (« Oui, supprimer cet élément »).
 
 Pour les **boutons d'action**, utiliser l'**infinitif** (style français courant) :
 
@@ -182,28 +206,30 @@ Cette règle s'applique aux titres de pages, de sections, de menus, de dialogues
 
 | Type de message        | Ponctuation             | Exemple                               |
 | ---------------------- | ----------------------- | ------------------------------------- |
-| **Erreur/Échec**       | Point d'exclamation `!` | Impossible de sauvegarder l'élément ! |
-| **Succès avec action** | Point d'exclamation `!` | Élément créé avec succès !            |
-| **Succès neutre**      | Aucune ou point         | Élément créé avec succès              |
+| **Erreur/Échec**       | Point `.`               | Impossible d'enregistrer l'élément. Réessaie. |
+| **Succès**             | Point `.`               | Élément créé.                         |
 | **Description/Info**   | Point `.`               | Ce champ est obligatoire.             |
-| **Label UI**           | Aucune                  | Enregistrer l'élément                 |
+| **Titre, bouton, label UI** | Aucune             | Enregistrer l'élément                 |
 
-**Règle importante** : En typographie française, il y a **toujours une espace** avant les signes de ponctuation doubles (`!`, `?`, `:`, `;`).
+**Règle générale** : les messages sont des phrases complètes qui finissent par un point. **Jamais** de point d'exclamation, même pour une erreur ou pour insister. Jamais « avec succès » ni d'équivalent. Pour un chargement ou une action qui demande plus de données, utiliser le caractère « … » (jamais « ... »).
+
+**Règle importante** : En typographie française, il y a **toujours une espace insécable** avant les signes de ponctuation doubles (`?`, `:`, `;`).
 
 | ✅ Correct                       | ❌ Incorrect                    |
 | ------------------------------- | ------------------------------ |
-| Filtre créé avec succès !       | Filtre créé avec succès!       |
-| Impossible de créer le filtre ! | Impossible de créer le filtre! |
+| Supprimer le filtre ?           | Supprimer le filtre?           |
 
 ### Pattern pour Messages d'Erreur
 
 Utiliser **toujours** le pattern « Impossible de + infinitif » :
 
-| ✅ Correct                 | ❌ Incorrect                  |
-| ------------------------- | ---------------------------- |
-| Impossible de sauvegarder | Erreur lors de la sauvegarde |
-| Impossible de supprimer   | N'a pas pu supprimer         |
-| Impossible de charger     | Échec du chargement          |
+Après la phrase d'erreur vient la prochaine étape. « Réessaie. » seulement pour un échec qui peut passer (réseau, conflit) ; si la personne doit changer quelque chose, dire quoi. L'erreur ne met pas la personne en cause.
+
+| ✅ Correct                                            | ❌ Incorrect                  |
+| ---------------------------------------------------- | ---------------------------- |
+| Impossible d'enregistrer l'élément. Réessaie.        | Erreur lors de la sauvegarde |
+| Impossible de supprimer l'élément. Réessaie.         | N'a pas pu supprimer         |
+| Impossible de charger la liste. Recharge la page.    | Échec du chargement          |
 
 ### Média (IMPORTANT)
 
@@ -261,12 +287,12 @@ Le terme **« Save »** se traduit **toujours** par **« Enregistrer »**. **Ne 
 1. **Tutoiement** : Utilise « tu » de manière cohérente dans toute l'interface. Le tutoiement est le standard des SaaS modernes qui s'adressent à un public technique (développeurs, content managers).
 
 2. **Messages concis** : Préfère les formulations directes et courtes :
-   - ✅ « Élément créé avec succès ! »
-   - ❌ « L'élément que tu as créé a bien été enregistré avec succès ! »
+   - ✅ « Élément créé. »
+   - ❌ « L'élément que tu as créé a bien été enregistré. »
 
 3. **Éviter le passif excessif** : Préfère la voix active quand c'est naturel :
-   - ✅ « Impossible de sauvegarder l'élément »
-   - ❌ « L'élément n'a pas pu être sauvegardé »
+   - ✅ « Impossible d'enregistrer l'élément. Réessaie. »
+   - ❌ « L'élément n'a pas pu être enregistré. »
 
 4. **Utiliser des verbes d'action** pour les boutons :
    - ✅ « Enregistrer », « Supprimer », « Publier »
@@ -276,11 +302,11 @@ Le terme **« Save »** se traduit **toujours** par **« Enregistrer »**. **Ne 
 
 | Anglais                      | Français naturel          |
 | ---------------------------- | ------------------------- |
-| Are you sure you want to...? | Tu veux vraiment... ?     |
-| Successfully created         | Créé avec succès          |
-| Failed to create             | Impossible de créer       |
+| Are you sure you want to…?   | Tu veux vraiment… ?       |
+| Created                      | Créé                      |
+| Could not create             | Impossible de créer       |
 | Please wait                  | Patiente un instant       |
-| Loading...                   | Chargement...             |
+| Loading…                     | Chargement…               |
 | No items found               | Aucun élément trouvé      |
 | Something went wrong         | Une erreur s'est produite |
 | Try again                    | Réessayer                 |

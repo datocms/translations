@@ -2,11 +2,24 @@
 
 Dieser Leitfaden definiert die Regeln für eine konsistente deutsche Übersetzung der DatoCMS-Oberfläche.
 
+## Regeln für Produkttexte
+
+Der englische Quelltext folgt den Regeln für Produkttexte in der `AGENTS.md` im Stammverzeichnis des Repositorys ("Words of the UI"). Die Übersetzung behält denselben ruhigen Ton:
+
+- **Keine Ausrufezeichen**, niemals. Kein "Sorry", kein "Ups", keine Emoticons.
+- **Kein "erfolgreich"** und keine Entsprechung. Die Vergangenheitsform sagt schon, dass es geklappt hat: "Datensatz gespeichert."
+- **Erfolg**: Sache + Partizip mit Punkt ("Datensatz gespeichert.").
+- **Fehler**: "konnte nicht + Infinitiv." Dann der nächste Schritt ("Der Datensatz konnte nicht gespeichert werden. Versuche es erneut.").
+- **Bestätigung**: Der Titel endet mit "?", der Text nennt die Folge, die Schaltfläche lautet "Ja, + Verb" ("Ja, Datensatz löschen").
+- **Eine Meldung ist ein ganzer Satz mit Punkt am Ende.** Titel, Schaltflächen und Beschriftungen haben keinen Punkt.
+- **Das Zeichen "…"**, niemals drei Punkte "...".
+- **"bitte"** nur bei einer echten Bitte.
+
 ## Grundregeln
 
 - **Informelles "du"** durchgehend verwenden (niemals "Sie")
 - **Technische Begriffe bleiben auf Englisch** (build, build trigger, deploy, webhook, adapter, schema, hook, payload)
-- **"bitte"** immer klein, außer am Satzanfang
+- **"bitte"** immer klein, außer am Satzanfang; nur bei einer echten Bitte verwenden
 
 ## Geschlechtsneutrale Sprache
 
@@ -24,9 +37,9 @@ Das Deutsche ist eine Sprache mit grammatischem Geschlecht, und das Geschlecht d
 | Du bist angemeldet                  | Du bist ein angemeldeter Benutzer     |
 | Du wurdest zum Projekt eingeladen   | Du bist der Eingeladene des Projekts  |
 | Du musst angemeldet sein            | Du musst ein angemeldeter Nutzer sein |
-| Willkommen an Bord!                 | Willkommen, lieber Nutzer!            |
+| Willkommen an Bord.                 | Willkommen, lieber Nutzer.            |
 
-**WICHTIG:** Dies gilt für **jede Person, deren Geschlecht wir nicht kennen** — nicht nur für die angesprochene, sondern auch für eine dritte (wer einen Datensatz bearbeitet hat, wer ins Projekt eingeladen wurde). Partizipien und Adjektive, die sich auf **Objekte** beziehen (Datensatz, Asset, Umgebung), behalten dagegen ihre normale grammatische Geschlechtsübereinstimmung: "Datensatz erfolgreich gelöscht", "Veröffentlicht", "diese Umgebung".
+**WICHTIG:** Dies gilt für **jede Person, deren Geschlecht wir nicht kennen** — nicht nur für die angesprochene, sondern auch für eine dritte (wer einen Datensatz bearbeitet hat, wer ins Projekt eingeladen wurde). Partizipien und Adjektive, die sich auf **Objekte** beziehen (Datensatz, Asset, Umgebung), behalten dagegen ihre normale grammatische Geschlechtsübereinstimmung: "Datensatz gelöscht.", "Veröffentlicht", "diese Umgebung".
 
 ## Interpolierte Substantive (WICHTIG)
 
@@ -62,14 +75,23 @@ Das Problem ist konkret: heißt ein Modell "Anker", ergibt `Neues {itemType}` di
 
 ## Disambiguierungsregeln
 
+### Collection (WICHTIG)
+
+Das englische "collection" bezeichnet zwei verschiedene Dinge. Verwende im Deutschen zwei verschiedene Wörter.
+
+| Englisch                                                  | ✅ Korrekt                                         |
+| --------------------------------------------------------- | ------------------------------------------------- |
+| Liste der Datensätze (Seite mit den Datensätzen eines Modells, "list") | Liste ("Zurück zur Liste", "Position in der Liste") |
+| Collection von Assets (ein Ordner der Media Area)         | Sammlung ("In Sammlung verschieben", "Asset-Sammlung") |
+
 ### Record/Datensatz (WICHTIG)
 
 Das englische "record" oder "item" wird **immer** als **"Datensatz"** übersetzt:
 
 | ✅ Korrekt                              | ❌ Falsch                            |
 | -------------------------------------- | ----------------------------------- |
-| Datensatz erfolgreich erstellt         | Eintrag erfolgreich erstellt        |
-| Datensatz konnte nicht gelöscht werden | Platte konnte nicht gelöscht werden |
+| Datensatz erstellt.                    | Eintrag erstellt.                   |
+| Datensatz konnte nicht gelöscht werden. | Platte konnte nicht gelöscht werden. |
 | Neuer Datensatz                        | Neue Aufnahme                       |
 | Datensatz speichern                    | Eintrag speichern                   |
 
@@ -112,8 +134,8 @@ Eine "Planung" (die einzelne zeitversetzte Regel) umfasst **sowohl Veröffentlic
 | Englisch                                      | ✅ Korrekt                                          |
 | --------------------------------------------- | -------------------------------------------------- |
 | Cancel scheduled publication?                 | Geplante Veröffentlichung abbrechen?               |
-| Scheduled publication successfully cancelled! | Geplante Veröffentlichung erfolgreich abgebrochen! |
-| Couldn't cancel scheduled publication!        | Geplante Veröffentlichung konnte nicht abgebrochen werden! |
+| Scheduled publication canceled.               | Geplante Veröffentlichung abgebrochen.             |
+| Could not cancel scheduled publication. Try again. | Geplante Veröffentlichung konnte nicht abgebrochen werden. Versuche es erneut. |
 | Yes, stop automatic publication               | Ja, automatische Veröffentlichung stoppen          |
 
 **Spiegelungs-Ausnahmen:** Die generische Schaltfläche "Cancel" bleibt "Abbrechen"; wo das Englische tatsächlich "stop" sagt, wird "stoppen" verwendet ("automatische Veröffentlichung stoppen"); "automatic/automatically" wird zu "automatisch".
@@ -155,7 +177,7 @@ Der Plural von "Block" ist im Deutschen **"Blöcke"**:
 | -------------------------- | -------------------------- |
 | Alle Blöcke ausklappen     | Alle Blocks ausklappen     |
 | 3 von 5 Blöcken ausgewählt | 3 von 5 Blocks ausgewählt  |
-| Blöcke erfolgreich kopiert | Blocks erfolgreich kopiert |
+| Blöcke kopiert.            | Blocks kopiert.            |
 
 ### Environment/Umgebung
 
@@ -181,13 +203,16 @@ Für Titel von Bestätigungsdialogen den **Infinitiv** mit Fragezeichen verwende
 | Bestätigungsdialog | "Diese Version wiederherstellen?" |
 | Bestätigungsdialog | "Datensatz unveröffentlichen?"    |
 
-Für **Aktionsschaltflächen** den **Imperativ** verwenden:
+Der Text des Dialogs nennt die Folge ("Der Datensatz wird dauerhaft gelöscht. Das lässt sich nicht rückgängig machen.").
 
-| Typ          | Beispiel            |
-| ------------ | ------------------- |
-| Schaltfläche | "Löschen"           |
-| Schaltfläche | "Wiederherstellen"  |
-| Schaltfläche | "Unveröffentlichen" |
+Für **Aktionsschaltflächen** den **Imperativ** verwenden; die Bestätigungsschaltfläche lautet "Ja, + Verb":
+
+| Typ                     | Beispiel                 |
+| ----------------------- | ------------------------ |
+| Schaltfläche            | "Löschen"                |
+| Schaltfläche            | "Wiederherstellen"       |
+| Schaltfläche            | "Unveröffentlichen"      |
+| Bestätigungsschaltfläche | "Ja, Datensatz löschen" |
 
 ### Überschriften (Headings)
 
@@ -208,27 +233,29 @@ Für **Aktionsschaltflächen** den **Imperativ** verwenden:
 
 ### Zeichensetzung in Meldungen
 
-| Nachrichtentyp        | Zeichensetzung     | Beispiel                                         |
-| --------------------- | ------------------ | ------------------------------------------------ |
-| **Fehler**            | Ausrufezeichen `!` | "Der Datensatz konnte nicht gespeichert werden!" |
-| **Erfolg mit Aktion** | Ausrufezeichen `!` | "Datensatz erfolgreich gespeichert!"             |
-| **Neutraler Erfolg**  | Keine oder Punkt   | "Datensatz erfolgreich gespeichert"              |
-| **Beschreibung/Info** | Punkt `.`          | "Dieses Feld ist erforderlich."                  |
-| **UI-Label**          | Keine              | "Datensatz speichern"                            |
+**Grundregel**: keine Ausrufezeichen, niemals. Eine Meldung ist ein ganzer Satz mit Punkt am Ende. Titel, Schaltflächen und Beschriftungen haben keinen Punkt. Statt drei Punkten das Zeichen "…" verwenden.
 
-**Grundregel**: Fehlermeldungen haben **immer** `!` für Dringlichkeit.
+| Nachrichtentyp        | Zeichensetzung     | Beispiel                                                          |
+| --------------------- | ------------------ | ----------------------------------------------------------------- |
+| **Fehler**            | Punkt `.`          | "Der Datensatz konnte nicht gespeichert werden. Versuche es erneut." |
+| **Erfolg**            | Punkt `.`          | "Datensatz gespeichert."                                          |
+| **Beschreibung/Info** | Punkt `.`          | "Dieses Feld ist erforderlich."                                   |
+| **UI-Label**          | Keine              | "Datensatz speichern"                                             |
+| **Ladezustand**       | Zeichen "…"        | "Wird geladen…"                                                   |
 
 ### Muster für Fehlermeldungen
 
-**Immer** das Muster "konnte nicht + Infinitiv" verwenden:
+**Immer** das Muster "konnte nicht + Infinitiv." verwenden, dann der nächste Schritt:
 
-| ✅ Korrekt                                 | ❌ Falsch                              |
-| ----------------------------------------- | ------------------------------------- |
-| Datensatz konnte nicht gespeichert werden | Ich konnte die Platte nicht speichern |
-| Datensatz konnte nicht gelöscht werden    | Unmöglich zu löschen                  |
-| Datei konnte nicht hochgeladen werden     | Fehler beim Hochladen                 |
+| ✅ Korrekt                                                  | ❌ Falsch                              |
+| ---------------------------------------------------------- | ------------------------------------- |
+| Der Datensatz konnte nicht gespeichert werden. Versuche es erneut. | Ich konnte die Platte nicht speichern |
+| Der Datensatz konnte nicht gelöscht werden. Versuche es erneut.    | Unmöglich zu löschen                  |
+| Die Datei konnte nicht hochgeladen werden. Versuche es erneut.     | Fehler beim Hochladen                 |
 
-**Niemals** "Ich konnte nicht..." oder umgangssprachliche Formulierungen verwenden.
+"Versuche es erneut." gehört nur zu einem Fehler, der vergehen kann (Netzwerk, Konflikt). Muss die Person etwas ändern, sage was. Der Fehler gibt niemandem die Schuld. Kein "Sorry", kein "Ups".
+
+**Niemals** "Ich konnte nicht …" oder umgangssprachliche Formulierungen verwenden.
 
 ## Glossar
 

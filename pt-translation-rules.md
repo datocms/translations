@@ -2,12 +2,25 @@
 
 Este guia define as regras para garantir consistência nas traduções em português europeu (pt-PT) da interface do DatoCMS.
 
+## Tom e Estilo do Texto de Origem
+
+O texto de origem em inglês segue as regras de texto do produto no `AGENTS.md` da raiz do repositório ("Words of the UI"). A tradução mantém o mesmo tom calmo e completo, sem dramatizar. Estas regras têm prioridade sobre qualquer exemplo mais antigo deste guia:
+
+- **Sem pontos de exclamação**, nunca. Sem "Desculpe", "Ops" ou equivalentes. Sem emoticons.
+- **Sem "com sucesso"** nem equivalentes ("com êxito"). O particípio já diz que funcionou.
+- **Sucesso**: coisa + particípio + ponto. "Registo guardado."
+- **Erro**: "Não foi possível" + infinitivo + ponto. Depois, o passo seguinte. "Não foi possível guardar o registo. Tente novamente."
+- **Confirmação**: o título termina em "?"; o corpo diz a consequência; o botão é "Sim, " + verbo. "Eliminar registo?" / "O registo será eliminado permanentemente. Esta ação não pode ser desfeita." / "Sim, eliminar este registo"
+- **"Por favor"** só quando se pede mesmo um favor. Uma instrução começa pelo verbo.
+- **Mensagens** (erro, aviso, confirmação, dica, estado vazio) são frases completas e terminam em ponto. **Títulos, botões, labels e itens de menu** não levam ponto.
+- **Reticências**: usar o carácter "…", nunca "…", para estados de carregamento e para ações que pedem mais dados ("A carregar…").
+
 ## Regras Fundamentais
 
 - **Tratamento formal impessoal** em toda a interface (evitar "você", preferir construções impessoais ou infinitivo)
 - **Termos técnicos em inglês** (build, deploy, webhook, adapter, schema, hook, payload, sandbox)
 - **Concordância verbal e nominal** adequada ao género e número
-- **"por favor"** sempre duas palavras (nunca "porfavor")
+- **"por favor"** sempre duas palavras (nunca "porfavor"), e só para um favor real
 - **Gerúndio europeu**: Use "está a fazer" (nunca "está fazendo")
 - **Confirmações**: Use "Tem a certeza" (nunca "Tem certeza")
 - **Grafia portuguesa**: "registo" (não "registro"), "facto" (não "fato")
@@ -40,7 +53,7 @@ Estratégias:
 | ✅ Neutro                                          | ❌ Com marca de género                              |
 | ------------------------------------------------- | -------------------------------------------------- |
 | "Tem a certeza que quer eliminar este registo?"   | "Tem a certeza de que está seguro de o eliminar?"  |
-| "Boas-vindas!" / "Boas-vindas a bordo!"           | "Bem-vindo!" / "Bem-vindo a bordo!"                |
+| "Boas-vindas." / "Boas-vindas a bordo."           | "Bem-vindo." / "Bem-vindo a bordo."                |
 | "Deseja continuar?" / "Como deseja proceder?"     | "Está pronto para continuar?"                      |
 | "Tem de iniciar sessão" / "É necessário autenticar-se" | "Tem de estar autenticado"                    |
 
@@ -78,6 +91,15 @@ O problema é concreto: se um modelo se chamar "Galeria", `Novo {itemType}` most
 
 ## Regras de Disambiguação
 
+### Collection (IMPORTANTE)
+
+Em inglês, "collection" indica duas coisas diferentes. Em português, usa duas palavras diferentes.
+
+| Inglês                                                       | ✅ Correto                                     |
+| ------------------------------------------------------------ | --------------------------------------------- |
+| lista de registos (a página com os registos de um modelo, "list") | lista ("Voltar à lista", "Posição na lista") |
+| collection de assets (uma pasta da Media Area)               | coleção ("Mover para coleção", "Coleção de assets") |
+
 ### Unpublish/Unpublishing
 
 O termo é **traduzido** para português. Preferir "despublicar" para consistência:
@@ -108,6 +130,14 @@ Para títulos de diálogos que pedem confirmação, usar o **infinitivo** com po
 | Diálogo de confirmação | "Cancelar publicação agendada?" |
 | Diálogo de confirmação | "Despublicar registos filhos?"  |
 
+O corpo do diálogo diz a consequência, em frase completa com ponto. O botão de confirmação é "Sim, " + verbo no infinitivo:
+
+| Parte  | Exemplo                                                                        |
+| ------ | ------------------------------------------------------------------------------ |
+| Título | "Eliminar registo?"                                                            |
+| Corpo  | "O registo será eliminado permanentemente. Esta ação não pode ser desfeita."   |
+| Botão  | "Sim, eliminar este registo"                                                   |
+
 Para **botões de ação**, usar o **infinitivo** (não imperativo):
 
 | Tipo  | Exemplo       |
@@ -130,19 +160,25 @@ Para **botões de ação**, usar o **infinitivo** (não imperativo):
 
 ### Pontuação nas Mensagens
 
-| Tipo de mensagem     | Pontuação               | Exemplo                                |
-| -------------------- | ----------------------- | -------------------------------------- |
-| **Erro/Falha**       | Ponto de exclamação `!` | "Não foi possível guardar o registo!"  |
-| **Sucesso com ação** | Ponto de exclamação `!` | "Registo guardado com sucesso!"        |
-| **Sucesso neutro**   | Sem pontuação ou ponto  | "Registo atualizado com sucesso"       |
-| **Descrição/Info**   | Ponto `.`               | "Este campo é obrigatório."            |
-| **Label de UI**      | Sem pontuação           | "Guardar registo"                      |
+| Tipo de mensagem         | Pontuação                  | Exemplo                                                  |
+| ------------------------ | -------------------------- | -------------------------------------------------------- |
+| **Erro/Falha**           | Ponto `.`                  | "Não foi possível guardar o registo. Tente novamente."   |
+| **Sucesso**              | Ponto `.`                  | "Registo guardado."                                      |
+| **Descrição/Info/Dica**  | Ponto `.`                  | "Este campo é obrigatório."                              |
+| **Título de confirmação**| Ponto de interrogação `?`  | "Eliminar registo?"                                      |
+| **Label, botão, título, item de menu** | Sem pontuação | "Guardar registo"                                  |
 
-**Regra geral**: Mensagens de erro têm **sempre** `!` para urgência. Mensagens de sucesso podem ter `!` para ênfase ou ser neutras.
+**Regra geral**: nunca usar ponto de exclamação. Uma mensagem é uma frase completa e termina em ponto; um título, botão ou label não leva ponto.
 
 ### Padrão para Mensagens de Erro
 
-Usar **sempre** o padrão "Não foi possível + infinitivo":
+Usar **sempre** o padrão "Não foi possível + infinitivo" e, a seguir, o passo seguinte. O erro não culpa a pessoa. "Tente novamente." só serve para uma falha que pode passar (rede, conflito); quando a pessoa tem de mudar algo, dizer o quê:
+
+| Exemplo completo                                                    |
+| ------------------------------------------------------------------- |
+| Não foi possível eliminar o registo. Tente novamente.               |
+| Não foi possível guardar o registo. Verifique os campos assinalados. |
+
 
 | ✅ Correto                  | ❌ Incorreto          |
 | -------------------------- | -------------------- |
@@ -206,8 +242,8 @@ Um único **agendamento** abrange **tanto a publicação como a despublicação*
 | Inglês                                        | ✅ Português                                    |
 | --------------------------------------------- | ---------------------------------------------- |
 | Cancel scheduled publication?                 | Cancelar publicação agendada?                  |
-| Scheduled publication successfully cancelled! | Agendamento da publicação cancelado com sucesso! |
-| Couldn't cancel scheduled publication!        | Não foi possível cancelar a publicação agendada! |
+| Scheduled publication canceled.               | Agendamento da publicação cancelado.           |
+| Could not cancel scheduled publication.       | Não foi possível cancelar a publicação agendada. Tente novamente. |
 | Yes, stop automatic publication               | Sim, parar a publicação automática             |
 
 Exceções de espelhamento do inglês: o botão genérico "Cancel" continua "Cancelar"; "stop" traduz-se por "parar" quando o inglês diz mesmo stop; "automatic/automatically" traduz-se por "automática/automaticamente".
@@ -237,12 +273,12 @@ As seguintes inconsistências foram identificadas nas traduções atuais:
 
 | Chave | Atual | Correto |
 | ----- | ----- | ------- |
-| `editor.item.scheduleUnpublishing.success` | "Registro programado..." | "Registo programado..." |
+| `editor.item.scheduleUnpublishing.success` | "Registro programado…" | "Registo programado…" |
 | `form.scheduleUnpublishing.date` | "Despublicar este registro em" | "Despublicar este registo em" |
-| `genericError.PUBLISHED_REFERENCES` | "...o registro, já que outros registros..." | "...o registo, já que outros registos..." |
+| `genericError.PUBLISHED_REFERENCES` | "…o registro, já que outros registros…" | "…o registo, já que outros registos…" |
 | `messages.confirm.askForRecursiveTreeUnpublish.title` | "Despublicar os registros filhos?" | "Despublicar os registos filhos?" |
-| `messages.confirm.askForRecursiveTreeUnpublish.unpublishRecursively` | "...todos os registros filhos" | "...todos os registos filhos" |
-| `messages.confirm.deleteScheduledUnpublishing.question` | "Este registro já não será..." | "Este registo já não será..." |
+| `messages.confirm.askForRecursiveTreeUnpublish.unpublishRecursively` | "…todos os registros filhos" | "…todos os registos filhos" |
+| `messages.confirm.deleteScheduledUnpublishing.question` | "Este registro já não será…" | "Este registo já não será…" |
 
 ### 2. "compartilhado" em vez de "partilhado"
 
@@ -254,8 +290,8 @@ As seguintes inconsistências foram identificadas nas traduções atuais:
 
 | Chave | Atual | Correto |
 | ----- | ----- | ------- |
-| `tabularItemsList.row.sortingDisabled` | "Você não pode reordenar..." | "Não é possível reordenar..." |
-| `versions.restore.disabledCurrentVersion` | "Você não pode reverter..." | "Não é possível reverter..." |
+| `tabularItemsList.row.sortingDisabled` | "Você não pode reordenar…" | "Não é possível reordenar…" |
+| `versions.restore.disabledCurrentVersion` | "Você não pode reverter…" | "Não é possível reverter…" |
 
 ### 4. "programada/programação" em vez de "agendada/agendamento"
 
@@ -263,8 +299,8 @@ A funcionalidade de agendamento mistura duas famílias de termos para "scheduled
 
 | Chave | Atual | Correto |
 | ----- | ----- | ------- |
-| `editor.item.destroyScheduledUnpublishing.success` | "Despublicação programada cancelada com sucesso!" | "Despublicação agendada cancelada com sucesso!" |
-| `editor.item.scheduleUnpublishing.success` | "Registo programado para despublicação com sucesso!" | "Registo agendado para despublicação com sucesso!" |
+| `editor.item.destroyScheduledUnpublishing.success` | "Despublicação programada cancelada." | "Despublicação agendada cancelada." |
+| `editor.item.scheduleUnpublishing.success` | "Registo programado para despublicação." | "Registo agendado para despublicação." |
 | `form.scheduleUnpublishing.button.default` | "Programar despublicação" | "Agendar despublicação" |
 | `filter.meta.unpublishing_scheduled_at` | "Despublicação programada em" | "Despublicação agendada em" |
 | `itemTable.metaCol._publication_scheduled_at` | "Publicação programada em" | "Publicação agendada em" |
@@ -293,7 +329,7 @@ Para uma experiência mais natural num produto SaaS:
 
 - **Ser conciso e direto**: Evitar verbosidade desnecessária
 - **Usar voz ativa**: "O registo foi guardado" em vez de construções passivas complexas
-- **Feedback claro**: "Guardado com sucesso!" é preferível a "A operação de guardar foi concluída com êxito"
+- **Feedback claro**: "Registo guardado." é preferível a "A operação de guardar foi concluída com êxito"
 
 ### Contrações Naturais
 
@@ -311,7 +347,7 @@ Em português europeu, as contrações são frequentes e naturais:
 
 - **Curtos e descritivos**: "Guardar" em vez de "Guardar alterações"
 - **Consistentes**: Usar sempre o mesmo termo para a mesma ação
-- **Sem pontuação final**: Botões e labels não levam ponto final
+- **Sem pontuação final**: Botões, títulos e labels não levam ponto final (as mensagens levam)
 
 ## Glossário
 

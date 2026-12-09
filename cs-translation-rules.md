@@ -2,11 +2,24 @@
 
 Tento průvodce definuje pravidla pro zajištění konzistentních českých překladů rozhraní DatoCMS.
 
+## Pravidla produktových textů
+
+Anglický zdroj se řídí pravidly produktových textů v kořenovém `AGENTS.md` repozitáře („Words of the UI"). Překlad drží stejný klidný tón:
+
+- **Žádné vykřičníky**, nikdy. Žádné „Promiň", „Ups" ani emotikony.
+- **Žádné „úspěšně"** ani jeho ekvivalenty. Minulý čas už říká, že akce proběhla: „Položka uložena."
+- **Úspěch**: věc + příčestí s tečkou („Položka uložena.").
+- **Chyba**: „Nepodařilo se + infinitiv." Pak další krok („Nepodařilo se uložit položku. Zkus to znovu.").
+- **Potvrzení**: titulek končí otazníkem, text říká důsledek, tlačítko je „Ano, + sloveso" („Ano, smazat tuto položku").
+- **Zpráva je celá věta s tečkou na konci.** Titulky, tlačítka a popisky tečku nemají.
+- **Znak „…"**, nikdy tři tečky „...".
+- **„prosím"** jen u skutečné prosby.
+
 ## Základní pravidla
 
 - **Neformální tykání** v celém rozhraní (nikdy „vy" nebo vykání)
 - **Technické pojmy zůstávají v angličtině** (build, deploy, webhook, adapter, schema, hook, payload, API, URL, SEO)
-- **„prosím"** vždy malými písmeny, pokud není na začátku věty
+- **„prosím"** vždy malými písmeny, pokud není na začátku věty; používej ho jen pro skutečnou prosbu
 
 ## Genderově neutrální jazyk
 
@@ -17,8 +30,8 @@ Tento průvodce definuje pravidla pro zajištění konzistentních českých př
 | ✅ Neutrální (oslovení uživatele)      | ❌ Rodově vázané                       |
 | ------------------------------------- | -------------------------------------- |
 | Opravdu chceš smazat tuto položku?    | Jsi si jistý, že chceš smazat položku? |
-| Přihlášení proběhlo úspěšně           | Úspěšně přihlášen                      |
-| Odhlášení proběhlo úspěšně            | Úspěšně odhlášen                       |
+| Přihlášení proběhlo.                  | Byl jsi přihlášen.                     |
+| Odhlášení proběhlo.                   | Byl jsi odhlášen.                      |
 | Pro pokračování se musíš přihlásit    | Musíš být přihlášen                    |
 | Byl dosažen maximální počet API tokenů | Dosáhl jsi maximálního počtu API tokenů |
 | Změnu provedl někdo jiný, obnov stránku | Změnil jsi to, obnov stránku          |
@@ -61,14 +74,23 @@ V češtině je problém dvojnásobný: kromě rodu vyžaduje věta i **pád**. 
 
 ## Pravidla pro disambiguaci
 
+### Collection (DŮLEŽITÉ)
+
+Anglické "collection" znamená dvě různé věci. V češtině použij dvě různá slova.
+
+| Angličtina                                             | ✅ Správně                                    |
+| ------------------------------------------------------ | -------------------------------------------- |
+| seznam položek (stránka s položkami jednoho modelu, "list") | seznam ("Zpět na seznam", "Pozice v seznamu") |
+| collection médií (složka v Media Area)                 | kolekce ("Přesunout do kolekce", "Kolekce médií") |
+
 ### Record/Item → Položka (DŮLEŽITÉ)
 
 Anglické „record" nebo „item" se **vždy** překládá jako **„položka"**:
 
 | ✅ Správně                      | ❌ Špatně                    |
 | ------------------------------ | --------------------------- |
-| Položka byla úspěšně vytvořena | Záznam byl úspěšně vytvořen |
-| Nepodařilo se smazat položku   | Nepodařilo se smazat záznam |
+| Položka vytvořena.             | Záznam vytvořen.            |
+| Nepodařilo se smazat položku.  | Nepodařilo se smazat záznam. |
 | Nová položka                   | Nový záznam                 |
 | Uložit položku                 | Uložit záznam               |
 
@@ -98,8 +120,8 @@ Pro publikování a odpublikování používejte tyto konzistentní tvary:
 
 | ✅ Správně                     | ❌ Špatně                       |
 | ----------------------------- | ------------------------------ |
-| Položka úspěšně publikována   | Položka úspěšně vypublikována  |
-| Položka úspěšně odpublikována | Položka úspěšně odepublikována |
+| Položka publikována.          | Položka vypublikována.         |
+| Položka odpublikována.        | Položka odepublikována.        |
 | Naplánovaná publikace         | Naplánované publikování        |
 | Zrušit odpublikování          | Zrušit de-publikaci            |
 
@@ -126,13 +148,13 @@ Zakázané jsou konkurenční varianty. „scheduled" **nikdy** nepřekládej ja
 
 Jeden „plán" (jedno odložené pravidlo) pokrývá **jak publikaci, tak odpublikování**. Obecné titulky (např. „Plán publikování") nesmí předpokládat pouze kontext publikace.
 
-**Zrušení plánu**: pro „cancel" používej napříč celým tokem **jediné konzistentní sloveso „zrušit"** (titulek dialogu, úspěšná hláška i chyba musí mít stejné sloveso).
+**Zrušení plánu**: pro „cancel" používej napříč celým tokem **jediné konzistentní sloveso „zrušit"** (titulek dialogu, hláška o dokončení akce i chyba musí mít stejné sloveso).
 
 | Anglicky                                | ✅ Správně                                 |
 | --------------------------------------- | ----------------------------------------- |
 | Cancel scheduled publication?           | Zrušit naplánovanou publikaci?            |
-| Scheduled publication … cancelled!      | Naplánovaná publikace úspěšně zrušena!    |
-| Couldn't cancel scheduled publication!  | Nepodařilo se zrušit naplánovanou publikaci! |
+| Scheduled publication … canceled.       | Naplánovaná publikace zrušena.            |
+| Could not cancel scheduled publication. Try again. | Nepodařilo se zrušit naplánovanou publikaci. Zkus to znovu. |
 
 **Výjimky pro zrcadlení angličtiny**: obecné tlačítko „Cancel" zůstává „Zrušit"; „budoucí" je přípustné jen tam, kde angličtina opravdu říká „Future" (např. „Future publication" → „Budoucí publikace"); slovo „automatic/automatically" se překládá jako „automatický/automaticky" (např. „Yes, stop automatic publication" → „Ano, zrušit automatickou publikaci").
 
@@ -174,7 +196,7 @@ Množné číslo slova „block" je v češtině **„bloky"**:
 | ------------------------- | -------------------------- |
 | Sbalit všechny bloky      | Sbalit všechny blocky      |
 | 3 z 5 bloků vybráno       | 3 z 5 blocks vybráno       |
-| Bloky úspěšně zkopírovány | Blocks úspěšně zkopírovány |
+| Bloky zkopírovány.        | Blocks zkopírovány.        |
 
 ### Environment/Prostředí
 
@@ -217,43 +239,48 @@ Pro titulky dialogů žádajících o potvrzení použijte **infinitiv** s otazn
 | Potvrzovací dialog | „Obnovit tuto verzi?"   |
 | Potvrzovací dialog | „Odpublikovat položku?" |
 
-Pro **akční tlačítka** použijte **imperativ**:
+Text dialogu říká důsledek („Položka bude trvale smazána. Tuto akci nelze vrátit.").
 
-| Typ      | Příklad        |
-| -------- | -------------- |
-| Tlačítko | „Smazat"       |
-| Tlačítko | „Obnovit"      |
-| Tlačítko | „Odpublikovat" |
+Pro **akční tlačítka** použijte **imperativ**; tlačítko potvrzení má tvar „Ano, + sloveso":
+
+| Typ                   | Příklad                  |
+| --------------------- | ------------------------ |
+| Tlačítko              | „Smazat"                 |
+| Tlačítko              | „Obnovit"                |
+| Tlačítko              | „Odpublikovat"           |
+| Tlačítko potvrzení    | „Ano, smazat tuto položku" |
 
 ### Interpunkce ve zprávách
 
-| Typ zprávy           | Interpunkce      | Příklad                         |
-| -------------------- | ---------------- | ------------------------------- |
-| **Chyba/Selhání**    | Vykřičník `!`    | „Nepodařilo se uložit položku!" |
-| **Úspěch s akcí**    | Vykřičník `!`    | „Položka úspěšně uložena!"      |
-| **Neutrální úspěch** | Žádná nebo tečka | „Položka úspěšně uložena"       |
-| **Popis/Info**       | Tečka `.`        | „Toto pole je povinné."         |
-| **UI label**         | Žádná            | „Uložit položku"                |
+**Obecné pravidlo**: žádné vykřičníky, nikdy. Zpráva je celá věta s tečkou na konci. Titulky, tlačítka a popisky tečku nemají. Místo tří teček používej znak „…".
 
-**Obecné pravidlo**: Chybové zprávy mají **vždy** `!` pro naléhavost.
+| Typ zprávy           | Interpunkce      | Příklad                                         |
+| -------------------- | ---------------- | ----------------------------------------------- |
+| **Chyba/Selhání**    | Tečka `.`        | „Nepodařilo se uložit položku. Zkus to znovu."  |
+| **Úspěch**           | Tečka `.`        | „Položka uložena."                              |
+| **Popis/Info**       | Tečka `.`        | „Toto pole je povinné."                         |
+| **UI label**         | Žádná            | „Uložit položku"                                |
+| **Načítání**         | Znak „…"         | „Načítání…"                                     |
 
 ### Vzor pro chybové zprávy
 
-**Vždy** používejte vzor „Nepodařilo se + infinitiv":
+**Vždy** používejte vzor „Nepodařilo se + infinitiv." a potom další krok:
 
-| ✅ Správně            | ❌ Špatně            |
-| -------------------- | ------------------- |
-| Nepodařilo se uložit | Nelze uložit        |
-| Nepodařilo se smazat | Nemohu smazat       |
-| Nepodařilo se nahrát | Chyba při nahrávání |
+| ✅ Správně                                  | ❌ Špatně            |
+| ------------------------------------------ | ------------------- |
+| Nepodařilo se uložit položku. Zkus to znovu. | Nelze uložit        |
+| Nepodařilo se smazat položku. Zkus to znovu. | Nemohu smazat       |
+| Nepodařilo se nahrát médium. Zkus to znovu.  | Chyba při nahrávání |
+
+„Zkus to znovu." patří jen k selhání, které může pominout (síť, konflikt). Když musí uživatel něco změnit, řekni co. Chyba nikoho neobviňuje. Žádné „Promiň" ani „Ups".
 
 ## Co by bylo přirozenější v českém SaaS produktu
 
 ### Obecné doporučení pro přirozenější češtinu
 
 1. **Kratší a přímější formulace**: České SaaS produkty často upřednostňují stručnost
-   - Místo „Položka byla úspěšně vytvořena" → „Položka vytvořena"
-   - Místo „Nepodařilo se uložit položku!" → „Uložení selhalo!"
+   - Místo „Položka byla vytvořena" → „Položka vytvořena."
+   - Chyba zůstává ve vzoru „Nepodařilo se uložit položku. Zkus to znovu."
 
 2. **Moderní technický slovník**: Čeští uživatelé SaaS jsou zvyklí na anglicismy
    - „deployment" místo „nasazení" je běžně akceptováno

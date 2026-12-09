@@ -2,12 +2,25 @@
 
 Este guia define as regras para garantir consistência nas traduções em português brasileiro da interface do DatoCMS.
 
+## Tom e Estilo do Texto de Origem
+
+O texto de origem em inglês segue as regras de texto do produto no `AGENTS.md` da raiz do repositório ("Words of the UI"). A tradução mantém o mesmo tom calmo e completo, sem dramatizar. Estas regras têm prioridade sobre qualquer exemplo mais antigo deste guia:
+
+- **Sem pontos de exclamação**, nunca. Sem "Desculpe", "Ops" ou equivalentes. Sem emoticons.
+- **Sem "com sucesso"** nem equivalentes. O particípio já diz que funcionou.
+- **Sucesso**: coisa + particípio + ponto. "Registro salvo."
+- **Erro**: "Não foi possível" + infinitivo + ponto. Depois, o próximo passo. "Não foi possível salvar o registro. Tente novamente."
+- **Confirmação**: o título termina em "?"; o corpo diz a consequência; o botão é "Sim, " + verbo. "Excluir registro?" / "O registro será excluído permanentemente. Esta ação não pode ser desfeita." / "Sim, excluir este registro"
+- **"Por favor"** só quando se pede mesmo um favor. Uma instrução começa pelo verbo.
+- **Mensagens** (erro, aviso, confirmação, dica, estado vazio) são frases completas e terminam em ponto. **Títulos, botões, labels e itens de menu** não levam ponto.
+- **Reticências**: use o caractere "…", nunca "…", para estados de carregamento e para ações que pedem mais dados ("Carregando…").
+
 ## Regras Fundamentais
 
 - **"Você" formal** em toda a interface (nunca "tu" ou tratamento excessivamente informal)
 - **Termos técnicos em inglês** (build, deploy, webhook, adapter, schema, hook, payload, sandbox)
 - **Concordância verbal e nominal** adequada ao gênero e número
-- **"por favor"** sempre duas palavras (nunca "porfavor")
+- **"por favor"** sempre duas palavras (nunca "porfavor"), e só para um favor real
 - **Gerúndio brasileiro**: Use "está fazendo" (não "está a fazer" do português europeu)
 - **Confirmações**: Use "Tem certeza" (não "Tem a certeza" do português europeu)
 
@@ -19,9 +32,9 @@ Observação sobre "Tem certeza": em pt-BR "certeza" é um substantivo, então "
 
 | ✅ Neutro                            | ❌ Gênero forçado                     |
 | ----------------------------------- | ------------------------------------ |
-| "Boas-vindas!"                      | "Seja bem-vindo!"                    |
-| "Que bom ter você por aqui!"        | "Bem-vindo!"                         |
-| "Acesso realizado com sucesso!"     | "Conectado com sucesso, seja bem-vindo!" |
+| "Boas-vindas."                      | "Seja bem-vindo."                    |
+| "Que bom ter você por aqui."        | "Bem-vindo."                         |
+| "Acesso realizado."                 | "Conectado, seja bem-vindo."         |
 | "Deseja continuar?"                 | "Você está certo de que quer continuar?" |
 | "Você precisa fazer login"          | "Você precisa estar logado"          |
 
@@ -59,6 +72,15 @@ O problema é concreto: se um modelo se chamar "Galeria", `Novo {itemType}` most
 
 ## Regras de Disambiguação
 
+### Collection (IMPORTANTE)
+
+Em inglês, "collection" indica duas coisas diferentes. Em português, use duas palavras diferentes.
+
+| Inglês                                                       | ✅ Correto                                       |
+| ------------------------------------------------------------ | ----------------------------------------------- |
+| lista de registros (a página com os registros de um modelo, "list") | lista ("Voltar para a lista", "Posição na lista") |
+| collection de assets (uma pasta da Área de Arquivos)         | coleção ("Mover para a coleção", "Coleção de assets") |
+
 ### Unpublish/Unpublishing
 
 O termo é **traduzido** para português:
@@ -91,8 +113,8 @@ Um "agendamento" (a regra diferida única) cobre **tanto a publicação quanto a
 | Inglês                                       | ✅ Correto                                       |
 | -------------------------------------------- | ---------------------------------------------- |
 | Cancel scheduled publication?                | Cancelar publicação agendada?                  |
-| Scheduled publication successfully cancelled! | Agendamento da publicação cancelada com sucesso! |
-| Couldn't cancel scheduled publication!       | Não foi possível cancelar o agendamento da publicação! |
+| Scheduled publication canceled.              | Agendamento da publicação cancelado.           |
+| Could not cancel scheduled publication.      | Não foi possível cancelar o agendamento da publicação. Tente novamente. |
 | Yes, stop automatic publication              | Sim, parar publicação automática               |
 
 ### Estados do registro (Record states)
@@ -128,6 +150,14 @@ Para títulos de diálogos que pedem confirmação, usar o **infinitivo** com po
 | Diálogo de confirmação | "Cancelar publicação agendada?" |
 | Diálogo de confirmação | "Despublicar registros filhos?" |
 
+O corpo do diálogo diz a consequência, em frase completa com ponto. O botão de confirmação é "Sim, " + verbo no infinitivo:
+
+| Parte  | Exemplo                                                                        |
+| ------ | ------------------------------------------------------------------------------ |
+| Título | "Remover registro?"                                                            |
+| Corpo  | "O registro será removido permanentemente. Esta ação não pode ser desfeita."   |
+| Botão  | "Sim, remover este registro"                                                   |
+
 Para **botões de ação**, usar o **infinitivo** (não imperativo):
 
 | Tipo  | Exemplo       |
@@ -150,19 +180,25 @@ Para **botões de ação**, usar o **infinitivo** (não imperativo):
 
 ### Pontuação nas Mensagens
 
-| Tipo de mensagem     | Pontuação               | Exemplo                               |
-| -------------------- | ----------------------- | ------------------------------------- |
-| **Erro/Falha**       | Ponto de exclamação `!` | "Não foi possível salvar o registro!" |
-| **Sucesso com ação** | Ponto de exclamação `!` | "Registro salvo com sucesso!"         |
-| **Sucesso neutro**   | Sem pontuação ou ponto  | "Registro atualizado com sucesso"     |
-| **Descrição/Info**   | Ponto `.`               | "Este campo é obrigatório."           |
-| **Label de UI**      | Sem pontuação           | "Salvar registro"                     |
+| Tipo de mensagem          | Pontuação                 | Exemplo                                                  |
+| ------------------------- | ------------------------- | -------------------------------------------------------- |
+| **Erro/Falha**            | Ponto `.`                 | "Não foi possível salvar o registro. Tente novamente."   |
+| **Sucesso**               | Ponto `.`                 | "Registro salvo."                                        |
+| **Descrição/Info/Dica**   | Ponto `.`                 | "Este campo é obrigatório."                              |
+| **Título de confirmação** | Ponto de interrogação `?` | "Remover registro?"                                      |
+| **Label, botão, título, item de menu** | Sem pontuação | "Salvar registro"                                    |
 
-**Regra geral**: Mensagens de erro têm **sempre** `!` para urgência. Mensagens de sucesso podem ter `!` para ênfase ou ser neutras.
+**Regra geral**: nunca use ponto de exclamação. Uma mensagem é uma frase completa e termina em ponto; um título, botão ou label não leva ponto.
 
 ### Padrão para Mensagens de Erro
 
-Usar **sempre** o padrão "Não foi possível + infinitivo":
+Usar **sempre** o padrão "Não foi possível + infinitivo" e, em seguida, o próximo passo. O erro não culpa a pessoa. "Tente novamente." só serve para uma falha que pode passar (rede, conflito); quando a pessoa precisa mudar algo, diga o quê:
+
+| Exemplo completo                                                      |
+| --------------------------------------------------------------------- |
+| Não foi possível remover o registro. Tente novamente.                 |
+| Não foi possível salvar o registro. Verifique os campos assinalados.  |
+
 
 | ✅ Correto                 | ❌ Incorreto          |
 | ------------------------- | -------------------- |

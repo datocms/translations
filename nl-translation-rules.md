@@ -2,13 +2,26 @@
 
 Deze handleiding definieert de regels om consistentie te waarborgen in de Nederlandse vertalingen van de DatoCMS-interface.
 
+## Regels voor Productteksten
+
+De Engelse brontekst volgt de regels voor productteksten in de root-`AGENTS.md` van de repository ("Words of the UI"). De vertaling houdt dezelfde rustige toon:
+
+- **Nooit uitroeptekens**, ook niet in foutmeldingen, succesmeldingen en welkomstteksten. Nooit "Sorry", "Oeps" of emoticons.
+- **Nooit "succesvol"** (of "met succes"): de verleden tijd zegt al dat het gelukt is.
+- **Succes**: ding + voltooid deelwoord + punt ("Record opgeslagen.").
+- **Fout**: "Kan ... niet ..." + de volgende stap ("Kan het record niet opslaan. Probeer het opnieuw.").
+- **Bevestiging**: titel met "?", tekst die het gevolg noemt, knop "Ja, + werkwoord" ("Ja, verwijderen").
+- **"Alsjeblieft"** alleen voor een echte gunst. Een instructie begint met het werkwoord ("Selecteer een model.").
+- **Berichten zijn volledige zinnen die eindigen met een punt**. Titels, knoppen en labels hebben geen punt.
+- **Het teken "…"**, nooit drie puntjes "...".
+
 ## Basisregels
 
 - **Informeel "je/jij"** door de hele interface (nooit "u")
 - **Technische termen in het Engels houden**: build, build trigger, deploy, webhook, adapter, schema, hook, payload, token, plugin, API, SEO, URL, asset
 - **"Asset"** blijft **altijd** in het Engels (niet vertalen als "bestand" of "media")
 - **"Save"** vertalen als **"Opslaan"** (nooit "Bewaren")
-- **Geen spatie voor leestekens** `!`, `?`, `:`, `;` (dit is correct Nederlands, anders dan Frans)
+- **Geen spatie voor leestekens** `?`, `:`, `;` (dit is correct Nederlands, anders dan Frans)
 - **Mannelijk standaard**: wanneer het geslacht niet duidelijk is, gebruik mannelijk ("Aangemaakt" niet "Aangemaakt(e)")
 
 ## Geïnterpoleerde Zelfstandige Naamwoorden (BELANGRIJK)
@@ -42,6 +55,15 @@ Concreet: heet een model "Galerij", dan levert `Nieuw {itemType}` de knop "Nieuw
 
 ## Regels voor Verduidelijking
 
+### Collection (BELANGRIJK)
+
+Het Engelse "collection" betekent twee verschillende dingen. Gebruik in het Nederlands twee verschillende woorden.
+
+| Engels                                                       | ✅ Correct                                     |
+| ------------------------------------------------------------ | --------------------------------------------- |
+| lijst van records (de pagina met de records van een model, "list") | lijst ("Terug naar de lijst", "Positie in de lijst") |
+| collection van assets (een map van de Media-galerij)         | collectie ("Verplaatsen naar collectie", "Asset-collectie") |
+
 ### Bijgewerkt vs Geüpdatet (BELANGRIJK)
 
 Gebruik **altijd** "bijgewerkt" of "bijwerken". Vermijd de anglicismen "geüpdatet", "geupdate" of "updaten".
@@ -49,7 +71,7 @@ Gebruik **altijd** "bijgewerkt" of "bijwerken". Vermijd de anglicismen "geüpdat
 | ✅ Correct               | ❌ Fout                |
 | ----------------------- | --------------------- |
 | Item bijgewerkt         | Item geüpdatet        |
-| Item bijwerken mislukt! | Item updaten mislukt! |
+| Item bijwerken mislukt  | Item updaten mislukt  |
 | Bijgewerkt op           | Geüpdatet op          |
 | Filter bijwerken        | Filter updaten        |
 
@@ -59,7 +81,7 @@ De huidige vertalingen bevatten inconsistenties die gecorrigeerd moeten worden:
 
 | Huidige (Fout)              | Correcte Vertaling        |
 | --------------------------- | ------------------------- |
-| `Item updaten mislukt!`     | `Item bijwerken mislukt!` |
+| `Item updaten mislukt`      | `Item bijwerken mislukt`  |
 | `Menu-items geupdate`       | `Menu-items bijgewerkt`   |
 | `Geupdate content`          | `Bijgewerkte content`     |
 | `gallerij` (meerdere keren) | `galerij` (één l)         |
@@ -72,8 +94,8 @@ In het Nederlands gebruiken we **"depubliceren"** (werkwoord) en **"depublicatie
 | ------------------------ | --------------------- |
 | Unpublish                | Depubliceren          |
 | Unpublishing             | Depublicatie          |
-| Couldn't unpublish       | Depubliceren mislukt! |
-| Successfully unpublished | Gedepubliceerd        |
+| Could not unpublish      | Kan niet depubliceren. Probeer het opnieuw. |
+| Unpublished              | Gedepubliceerd        |
 
 ### Titels van Bevestigingsdialogen
 
@@ -84,6 +106,8 @@ Voor titels van dialoogvensters die bevestiging vragen, gebruik de **infinitief*
 | Bevestigingsdialoog | Item verwijderen?     |
 | Bevestigingsdialoog | Versie herstellen?    |
 | Bevestigingsdialoog | Publicatie annuleren? |
+
+De **tekst** van de dialoog noemt het gevolg, in een volledige zin met punt ("Het record wordt definitief verwijderd. Dit kan niet ongedaan worden gemaakt."). De **bevestigingsknop** is "Ja, + werkwoord" ("Ja, verwijderen").
 
 Voor **actieknoppen**, gebruik de **infinitief**:
 
@@ -107,23 +131,26 @@ Voor **actieknoppen**, gebruik de **infinitief**:
 
 ### Leestekens in Berichten
 
-| Type bericht          | Leesteken        | Voorbeeld                  |
-| --------------------- | ---------------- | -------------------------- |
-| **Fout/Mislukt**      | Uitroepteken `!` | Item opslaan mislukt!      |
-| **Succes met actie**  | Uitroepteken `!` | Item succesvol aangemaakt! |
-| **Succes neutraal**   | Geen of punt     | Item opgeslagen            |
-| **Beschrijving/Info** | Punt `.`         | Dit veld is verplicht.     |
-| **UI-label**          | Geen             | Item opslaan               |
+| Type bericht                  | Leesteken        | Voorbeeld                                          |
+| ----------------------------- | ---------------- | -------------------------------------------------- |
+| **Fout/Mislukt**              | Punt `.`         | Kan het record niet opslaan. Probeer het opnieuw.  |
+| **Succes**                    | Punt `.`         | Record opgeslagen.                                 |
+| **Beschrijving/Info**         | Punt `.`         | Dit veld is verplicht.                             |
+| **Titel, knop, UI-label**     | Geen             | Record opslaan                                     |
+
+**Hoofdregel**: **nooit** een uitroepteken `!`. Berichten zijn volledige zinnen met een punt; titels, knoppen en labels hebben geen punt. Nooit "succesvol": het voltooid deelwoord is genoeg.
 
 ### Patronen voor Foutmeldingen
 
-Gebruik **consistent** het patroon "... mislukt!" of "Kon ... niet ...":
+Gebruik **consistent** het patroon "Kan ... niet ...." gevolgd door de volgende stap:
 
-| ✅ Correct                  | ❌ Fout                  |
-| -------------------------- | ----------------------- |
-| Item opslaan mislukt!      | Fout bij opslaan        |
-| Kon item niet verwijderen! | Error: item verwijderen |
-| Bestand uploaden mislukt!  | Upload gefaald          |
+| ✅ Correct                                           | ❌ Fout                 |
+| --------------------------------------------------- | ----------------------- |
+| Kan het record niet opslaan. Probeer het opnieuw.   | Fout bij opslaan        |
+| Kan het record niet verwijderen. Probeer het opnieuw. | Error: item verwijderen |
+| Kan het bestand niet uploaden. Probeer het opnieuw. | Upload gefaald          |
+
+"Probeer het opnieuw." is alleen de volgende stap bij een storing die kan overgaan (netwerk, conflict). Moet de persoon zelf iets aanpassen, zeg dan wat. Een foutmelding geeft de gebruiker niet de schuld.
 
 ### Uitvouwen/Invouwen
 
@@ -183,8 +210,8 @@ Eén "planning" (de enkele uitgestelde regel) dekt **zowel** publicatie **als** 
 | Engels                                  | ✅ Correct                            |
 | --------------------------------------- | ------------------------------------ |
 | Cancel scheduled publication?           | Geplande publicatie annuleren?       |
-| Scheduled publication successfully cancelled! | Geplande publicatie geannuleerd! |
-| Couldn't cancel scheduled publication!  | Geplande publicatie annuleren mislukt! |
+| Scheduled publication canceled.         | Geplande publicatie geannuleerd.     |
+| Could not cancel scheduled publication. | Kan de geplande publicatie niet annuleren. Probeer het opnieuw. |
 | Yes, stop automatic publication         | Ja, stop automatisch publiceren      |
 
 ### Recordstatussen (BELANGRIJK)
@@ -210,12 +237,12 @@ Voor "Unpublished changes" bestaat drift in de huidige vertalingen: gebruik cons
 1. **Informeel "je"**: Gebruik consistent "je" door de hele interface. Dit is de standaard voor moderne SaaS-producten.
 
 2. **Directe berichten**: Geef voorkeur aan korte, duidelijke formuleringen:
-   - ✅ "Item aangemaakt!"
-   - ❌ "Het item dat je hebt aangemaakt is succesvol opgeslagen!"
+   - ✅ "Record aangemaakt."
+   - ❌ "Het record dat je hebt aangemaakt is succesvol opgeslagen."
 
 3. **Vermijd passief waar mogelijk**: Geef voorkeur aan actieve formuleringen:
-   - ✅ "Kon item niet opslaan!"
-   - ❌ "Het item kon niet worden opgeslagen!"
+   - ✅ "Kan het record niet opslaan. Probeer het opnieuw."
+   - ❌ "Het record kon niet worden opgeslagen."
 
 4. **Actiegerichte knoppen**: Gebruik werkwoorden voor knoppen:
    - ✅ "Opslaan", "Verwijderen", "Publiceren"
@@ -225,11 +252,11 @@ Voor "Unpublished changes" bestaat drift in de huidige vertalingen: gebruik cons
 
 | Engels                       | Natuurlijk Nederlands    |
 | ---------------------------- | ------------------------ |
-| Are you sure you want to...? | Weet je zeker dat je...? |
-| Successfully created         | Aangemaakt               |
-| Failed to create             | Aanmaken mislukt!        |
-| Please wait                  | Even geduld...           |
-| Loading...                   | Laden...                 |
+| Are you sure you want to…?   | Weet je zeker dat je…?   |
+| Created                      | Aangemaakt               |
+| Could not create             | Kan niet aanmaken. Probeer het opnieuw. |
+| Please wait                  | Even geduld…             |
+| Loading…                     | Laden…                   |
 | No items found               | Geen items gevonden      |
 | Something went wrong         | Er ging iets mis         |
 | Try again                    | Probeer opnieuw          |
@@ -305,7 +332,7 @@ Maar behoud gevestigde technische termen: **API**, **webhook**, **token**, **plu
 "Selected" → "Geselecteerd"
 "Settings" → "Instellingen"
 "Sidebar" → "Zijbalk"
-"Success" → "Gelukt" of "Succesvol"
+"Success" → "Gelukt" (als label; nooit "succesvol" in een bericht)
 "Tag" → "Tag" (niet vertalen)
 "Title" → "Titel"
 "Token" → "Token" (niet vertalen)
