@@ -710,6 +710,7 @@
   "filter.meta.copyright": "Copyright",
   "filter.meta.created_at": "Vytvořeno dne",
   "filter.meta.creator": "Autor",
+  "filter.meta.custom_data": "Vlastní data",
   "filter.meta.filename": "Název souboru",
   "filter.meta.first_published_at": "Prvně publikováno dne",
   "filter.meta.format": "Přípona souboru",

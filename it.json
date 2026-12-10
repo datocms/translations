@@ -710,6 +710,7 @@
   "filter.meta.copyright": "Copyright",
   "filter.meta.created_at": "Creato il",
   "filter.meta.creator": "Creatore",
+  "filter.meta.custom_data": "Dati custom",
   "filter.meta.filename": "Nome file",
   "filter.meta.first_published_at": "Prima pubblicazione il",
   "filter.meta.format": "Estensione file",

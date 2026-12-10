@@ -1199,6 +1199,7 @@
   "filter.meta.copyright": "Copyright",
   "filter.meta.created_at": "Created at",
   "filter.meta.creator": "Creator",
+  "filter.meta.custom_data": "Custom data",
   "filter.meta.filename": "File name",
   "filter.meta.first_published_at": "First published at",
   "filter.meta.format": "File extension",

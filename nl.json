@@ -710,6 +710,7 @@
   "filter.meta.copyright": "Copyright",
   "filter.meta.created_at": "Aangemaakt op",
   "filter.meta.creator": "Maker",
+  "filter.meta.custom_data": "Custom data",
   "filter.meta.filename": "Bestandsnaam",
   "filter.meta.first_published_at": "Voor het eerst gepubliceerd op",
   "filter.meta.format": "Bestandsextensie",
