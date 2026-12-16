@@ -1578,6 +1578,8 @@
   "richText.dropdown.copyBlock": "Copier dans le presse-papier",
   "richText.dropdown.duplicate": "Dupliquer",
   "richText.dropdown.expand": "Tout déplier",
+  "richText.dropdown.insert.down": "Ajouter un bloc en dessous",
+  "richText.dropdown.insert.up": "Ajouter un bloc au-dessus",
   "richText.dropdown.move": "Déplacer",
   "richText.dropdown.move.bottom": "Déplacer tout en bas",
   "richText.dropdown.move.down": "Déplacer vers le bas",

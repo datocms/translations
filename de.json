@@ -1578,6 +1578,8 @@
   "richText.dropdown.copyBlock": "In die Zwischenablage kopieren",
   "richText.dropdown.duplicate": "Duplizieren",
   "richText.dropdown.expand": "Alle ausklappen",
+  "richText.dropdown.insert.down": "Block darunter hinzufügen",
+  "richText.dropdown.insert.up": "Block darüber hinzufügen",
   "richText.dropdown.move": "Verschieben",
   "richText.dropdown.move.bottom": "Nach unten verschieben",
   "richText.dropdown.move.down": "Nach unten verschieben",

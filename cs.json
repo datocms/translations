@@ -1578,6 +1578,8 @@
   "richText.dropdown.copyBlock": "Kopírovat do schránky",
   "richText.dropdown.duplicate": "Duplikovat",
   "richText.dropdown.expand": "Rozbalit vše",
+  "richText.dropdown.insert.down": "Přidat blok níže",
+  "richText.dropdown.insert.up": "Přidat blok výše",
   "richText.dropdown.move": "Přesunout",
   "richText.dropdown.move.bottom": "Přesunout na konec",
   "richText.dropdown.move.down": "Přesunout dolů",

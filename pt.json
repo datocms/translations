@@ -1578,6 +1578,8 @@
   "richText.dropdown.copyBlock": "Copiar para a área de transferência",
   "richText.dropdown.duplicate": "Duplicar",
   "richText.dropdown.expand": "Expandir todos",
+  "richText.dropdown.insert.down": "Adicionar bloco abaixo",
+  "richText.dropdown.insert.up": "Adicionar bloco acima",
   "richText.dropdown.move": "Mover",
   "richText.dropdown.move.bottom": "Mover para o final",
   "richText.dropdown.move.down": "Mover para baixo",

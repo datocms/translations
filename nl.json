@@ -1578,6 +1578,8 @@
   "richText.dropdown.copyBlock": "Kopieer naar klembord",
   "richText.dropdown.duplicate": "Dupliceren",
   "richText.dropdown.expand": "Alles uitvouwen",
+  "richText.dropdown.insert.down": "Blok hieronder toevoegen",
+  "richText.dropdown.insert.up": "Blok hierboven toevoegen",
   "richText.dropdown.move": "Verplaatsen",
   "richText.dropdown.move.bottom": "Verplaats naar beneden",
   "richText.dropdown.move.down": "Verplaats omlaag",
