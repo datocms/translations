@@ -2000,6 +2000,7 @@
   "versions.noValue": "Geen waarde",
   "versions.onlyShowDifferences": "Toon alleen verschillen",
   "versions.previousVersion": "Vorige versie",
+  "versions.publishedVersion": "Gepubliceerde versie",
   "versions.restore.action": "Deze versie herstellen",
   "versions.restore.description": "Versie van {date}",
   "versions.restore.description.current": "Huidige versie - {date}",

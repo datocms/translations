@@ -2000,6 +2000,7 @@
   "versions.noValue": "Nessun valore",
   "versions.onlyShowDifferences": "Mostra solo le differenze",
   "versions.previousVersion": "Versione precedente",
+  "versions.publishedVersion": "Versione pubblicata",
   "versions.restore.action": "Ripristina questa versione",
   "versions.restore.description": "Versione del {date}",
   "versions.restore.description.current": "Versione attuale - {date}",

@@ -2000,6 +2000,7 @@
   "versions.noValue": "Žádná hodnota",
   "versions.onlyShowDifferences": "Zobrazit pouze rozdíly",
   "versions.previousVersion": "Předchozí verze",
+  "versions.publishedVersion": "Publikovaná verze",
   "versions.restore.action": "Obnovit tuto verzi",
   "versions.restore.description": "Verze z {date}",
   "versions.restore.description.current": "Aktuální verze - {date}",

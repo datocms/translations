@@ -608,6 +608,7 @@
   "versions.loading": "Loading…",
   "versions.onlyShowDifferences": "Only show differences",
   "versions.previousVersion": "Previous version",
+  "versions.publishedVersion": "Published version",
   "versions.restore.action": "Restore this version",
   "versions.restore.description": "Version at {date}",
   "versions.thisVersion": "This version",
