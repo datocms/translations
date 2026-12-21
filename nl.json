@@ -1659,7 +1659,7 @@
   "seo.image": "Social card-afbeelding",
   "seo.image.hint": "Deze afbeelding wordt weergegeven op socialemediaplatforms wanneer jij of iemand anders deze content deelt",
   "seo.noIndex": "Voorkomen dat deze pagina wordt geïndexeerd door zoekmachines?",
-  "seo.noIndex.hint": "Dit voegt een Robots-meta-tag `noindex` toe aan de pagina.",
+  "seo.noIndex.hint": "Dit voegt een Robots-meta-tag <code>noindex</code> toe aan de pagina.",
   "seo.title": "Titel",
   "seo.title.hint": "Dit wordt gebruikt als paginatitel in zoekresultaten en op socialemediaplatforms",
   "seo.twitterCard": "Type Twitter (X)-kaart",

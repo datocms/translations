@@ -1659,7 +1659,7 @@
   "seo.image": "Image de partage",
   "seo.image.hint": "Cette image s'affichera sur les réseaux sociaux lorsque tu partageras ce contenu ou que quelqu'un d'autre le partagera",
   "seo.noIndex": "Empêcher l'indexation de cette page par les moteurs de recherche ?",
-  "seo.noIndex.hint": "Cela ajoutera à la page une balise meta Robots `noindex`.",
+  "seo.noIndex.hint": "Cela ajoutera à la page une balise meta Robots <code>noindex</code>.",
   "seo.title": "Titre",
   "seo.title.hint": "Sera utilisé comme titre dans les résultats de recherche et sur les réseaux sociaux",
   "seo.twitterCard": "Type de carte Twitter (X)",

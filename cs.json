@@ -1659,7 +1659,7 @@
   "seo.image": "Obrázek pro sdílení",
   "seo.image.hint": "Tento obrázek se zobrazí na sociálních sítích, když ty nebo někdo jiný sdílí tento obsah",
   "seo.noIndex": "Zakázat indexování této stránky ve vyhledávačích?",
-  "seo.noIndex.hint": "Do stránky se přidá meta tag Robots `noindex`.",
+  "seo.noIndex.hint": "Do stránky se přidá meta tag Robots <code>noindex</code>.",
   "seo.title": "Název",
   "seo.title.hint": "Bude použit jako název stránky ve výsledcích vyhledávání a na sociálních sítích",
   "seo.twitterCard": "Typ Twitter (X) card",

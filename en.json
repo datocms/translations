@@ -1879,7 +1879,7 @@
   "selectiveUnpublishingForm.title": "Unpublish specific content",
   "selectiveUnpublishingForm.unpublishableLocales": "Select what you want to unpublish",
   "seo.noIndex": "Prevent this page from being indexed by search engines?",
-  "seo.noIndex.hint": "This will add a Robots `noindex` meta tag to the page.",
+  "seo.noIndex.hint": "This will add a Robots <code>noindex</code> meta tag to the page.",
   "seo.twitterCard": "Twitter (X) card type",
   "seo.twitterCard.hint": "This will be the type of card used for sharing on Twitter (X)",
   "seo.twitterCard.placeholder": "Use the default SEO preference for this project",

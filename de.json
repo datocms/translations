@@ -1659,7 +1659,7 @@
   "seo.image": "Social-Card-Bild",
   "seo.image.hint": "Dieses Bild wird auf sozialen Medien angezeigt, wenn du oder jemand anderes diesen Inhalt teilt.",
   "seo.noIndex": "Suchmaschinen davon abhalten, diese Seite zu indexieren?",
-  "seo.noIndex.hint": "Dadurch wird der Seite ein Robots-Meta-Tag `noindex` hinzugefügt.",
+  "seo.noIndex.hint": "Dadurch wird der Seite ein Robots-Meta-Tag <code>noindex</code> hinzugefügt.",
   "seo.title": "Titel",
   "seo.title.hint": "Dies wird als Seitentitel in den Suchergebnissen und auf sozialen Medien verwendet.",
   "seo.twitterCard": "Twitter (X) Kartentyp",

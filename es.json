@@ -1659,7 +1659,7 @@
   "seo.image": "Imagen para redes sociales",
   "seo.image.hint": "Esta imagen se mostrará en las plataformas de redes sociales cuando tú o alguien más comparta este contenido",
   "seo.noIndex": "¿Evitar que esta página sea indexada por los motores de búsqueda?",
-  "seo.noIndex.hint": "Esto añadirá a la página una meta tag Robots `noindex`.",
+  "seo.noIndex.hint": "Esto añadirá a la página una meta tag Robots <code>noindex</code>.",
   "seo.title": "Título",
   "seo.title.hint": "Se usará como título de la página en los resultados de búsqueda y en las plataformas de redes sociales",
   "seo.twitterCard": "Tipo de tarjeta de Twitter (X)",
